@@ -5,9 +5,10 @@ Welcome to the Craftsy-Etsy-Clone wiki!
 
 * Users can sign up, log in, and log out.
 * Users can use a demo log in to try the site.
-* Users can't use certain features without logging in (like Creating Products, leaving reviews and fauxliking posts).
-* Logged in users are directed to their profile page which displays their fauxtweets.
-* Logged out users are directed to a page displaying several recent fauxtweets.
+* Users can't use certain features without logging in (like Creating Products, leaving reviews, etc.)
+* Users who log in while browsing a product will be redirected to the product page.
+* Logged out users are redirected to home page.
+
 
 ## **Products**
 
@@ -18,6 +19,7 @@ _Authenticated / Authorized Users:_
 * Users should be able to create a Product.
 * Users should be able to update their Product(s).
 * Users should be able to delete their Product(s).
+
 
 ## **Reviews**
 
