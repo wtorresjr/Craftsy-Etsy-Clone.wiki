@@ -14,17 +14,17 @@ Welcome to the Craftsy-Etsy-Clone wiki!
 _All Users:_
 * Users should be able to view all Products.
 
-Authenticated / Authorized Users:
+_Authenticated / Authorized Users:_
 * Users should be able to create a Product.
 * Users should be able to update their Product(s).
 * Users should be able to delete their Product(s).
 
 ## **Reviews**
 
-All Users:
+_All Users:_
 * Users should be able to view all reviews on a Product.
 
-_Authenticated Users / Authorized:_
+_Authenticated / Authorized Users:_
 * Users should be able to create a review for a Product.
 * Users should be able to update their review for a Product.
 * Users should be able to delete their review from a Product.
@@ -48,10 +48,12 @@ _Authenticated:_
 
 
 ## **Bonus: Search**
+
 * Users should be able to search for Products.
 * Users should be able to view the results of their search.
 
 
 ## **Bonus: Past Orders/Reorder**
+
 * Users should be able to view their past orders.
 * Users should be able to reorder any of their past orders.
