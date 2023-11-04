@@ -77,6 +77,7 @@ Valid data:
 * If a user chooses to change the data on any of the fields, the update button will be enabled.
 * If the user changes data on any of the fields but does not meet the validation criteria, the update button will remain disabled.
 * If a user does not choose to change the data, the update button will remain disabled.
+* If a user selects the cancel button, the user will be redirected to the previous page and any data that was changed by the user will be reset back to the original product details data.
 
 Valid data:
 - Product name must be between 3 and 50 characters.
