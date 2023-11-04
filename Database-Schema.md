@@ -27,7 +27,17 @@ column name | data type | details
 id | integer | not null, primary key
 review | string | not null
 reviewer | integer | not null, foreign key( user.id )
-product | integer | not null, foreign key( product.id )
+reviewed_product | integer | not null, foreign key( product.id )
+created_at | datetime | not null
+updated-at | datetime | not null
+
+### Favorites Table
+
+column name | data type | details
+-- | -- | --
+id | integer | not null, primary key
+fav_product | integer | not null, foreign key( product.id )
+favorited_by | integer | not null, foreign key ( user.id )
 created_at | datetime | not null
 updated-at | datetime | not null
 
@@ -36,7 +46,7 @@ updated-at | datetime | not null
 column name | data type | details
 -- | -- | --
 id | integer | not null, primary key
-product | integer | not null, foreign key( product.id )
+product_ordered | integer | not null, foreign key( product.id )
 buyer | integer | not null, foreign key ( user.id )
 created_at | datetime | not null
 updated-at | datetime | not null
