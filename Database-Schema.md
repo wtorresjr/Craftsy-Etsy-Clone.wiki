@@ -5,6 +5,9 @@ column name | data type | details
 id | integer | not null, primary key
 username | string | not null, unique
 email | string | not null, unique
+first_name | string | not null
+last_name | string | not null
+password | string | not null
 created_at | datetime | not null
 updated_at | datetime | not null
 
@@ -16,11 +19,11 @@ id | integer | not null, primary key
 name | string | not null
 description | string | not null
 price | decimal | not null
-seller | integer | not null, foreign key( users.id )
+user_id | integer | not null, foreign key( users.id )
 created_at | datetime | not null
 updated_at | datetime | not null
 
-* `seller` references `users` table
+* `user_id` references `users` table
 
 ### Reviews Table
 
@@ -28,8 +31,8 @@ column name | data type | details
 -- | -- | --
 id | integer | not null, primary key
 review | string | not null
-reviewer | integer | not null, foreign key( users.id )
-reviewed_product | integer | not null, foreign key( products.id )
+reviewer_id | integer | not null, foreign key( users.id )
+reviewed_product_id | integer | not null, foreign key( products.id )
 created_at | datetime | not null
 updated_at | datetime | not null
 
@@ -41,12 +44,12 @@ updated_at | datetime | not null
 column name | data type | details
 -- | -- | --
 id | integer | not null, primary key
-fav_product | integer | not null, foreign key( products.id )
+fav_product_id | integer | not null, foreign key( products.id )
 favorited_by | integer | not null, foreign key ( users.id )
 created_at | datetime | not null
 updated_at | datetime | not null
 
-* `fav_product` references `products` table
+* `fav_product_id` references `products` table
 * `favorited_by` references `users` table
 
 ### Orders Table
@@ -54,13 +57,13 @@ updated_at | datetime | not null
 column name | data type | details
 -- | -- | --
 id | integer | not null, primary key
-product_ordered | integer | not null, foreign key( products.id )
-buyer | integer | not null, foreign key ( users.id )
+product_ordered_id | integer | not null, foreign key( products.id )
+buyer_id | integer | not null, foreign key ( users.id )
 created_at | datetime | not null
 updated_at | datetime | not null
 
-* `product_ordered` references `products` table
-* `buyer` references `users` table
+* `product_ordered_id` references `products` table
+* `buyer_id` references `users` table
 
 
 
