@@ -6,7 +6,7 @@ id | integer | not null, primary key
 username | string | not null, unique
 email | string | not null, unique
 created_at | datetime | not null
-updated-at | datetime | not null
+updated_at | datetime | not null
 
 ### Products Table
 
@@ -18,7 +18,7 @@ description | string | not null
 price | decimal | not null
 seller | integer | not null, foreign key( user.id )
 created_at | datetime | not null
-updated-at | datetime | not null
+updated_at | datetime | not null
 
 ### Reviews Table
 
@@ -29,7 +29,7 @@ review | string | not null
 reviewer | integer | not null, foreign key( user.id )
 reviewed_product | integer | not null, foreign key( product.id )
 created_at | datetime | not null
-updated-at | datetime | not null
+updated_at | datetime | not null
 
 ### Favorites Table
 
@@ -39,7 +39,7 @@ id | integer | not null, primary key
 fav_product | integer | not null, foreign key( product.id )
 favorited_by | integer | not null, foreign key ( user.id )
 created_at | datetime | not null
-updated-at | datetime | not null
+updated_at | datetime | not null
 
 ### Orders Table
 
@@ -49,7 +49,7 @@ id | integer | not null, primary key
 product_ordered | integer | not null, foreign key( product.id )
 buyer | integer | not null, foreign key ( user.id )
 created_at | datetime | not null
-updated-at | datetime | not null
+updated_at | datetime | not null
 
 
 
