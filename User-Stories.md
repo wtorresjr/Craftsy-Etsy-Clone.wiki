@@ -90,7 +90,11 @@ Valid data:
 
 
 # Reviews
-## Create 
+
+## View Reviews
+* When the user is on a product detail's page, a list of all of the reviews for that product will be displayed.
+
+## Create Reviews
 * As an authenticated user (but NOT the owner of the selected product) and as long as the user did not create a review for a specific product, the product detail's page will have a "Create Review" button available to them. 
 * When the create review button is clicked, a modal will pop up which will prompt the user to input their review and star rating of the product. The "Leave Review Button" will be disabled until a user selects the number of stars to rate the product.
 
@@ -98,8 +102,19 @@ Valid data:
 - Review text can be null; however if adding text, text should be between 3 and 255 characters.
 - Star rating should be an integer between 1 and 5.
 
+## Delete Reviews
+* While a user is on a product's detail page and the user had created a review for that product, a "Delete Review" button will be displayed below that user's review.
+* When a user clicks on the "Delete Review" button a modal pops up prompting the user to choose whether to delete their review or keep their review. 
+* If a user chooses to delete their review, the modal will close and the review will be removed from the database the product's detail page.
+* If a user chooses to keep the review, the modal will close and the review will remain on the database and the product's detail page.
 
+## Update Reviews
+* While a user is on a product's detail page and the user had created a review for that product, an "Update Review" button will be displayed below that user's review.
+* If the user chooses to update their review by clicking on the "Update Review" button, a modal will pop up with the review text and star rating fields populated with the previous data.
+* If the user clicks on the "Update" button, the modal will close and the review will be updated in both the database and the product detail's page.
+* If the user clicks on the "Keep Review" button, the modal will close and the review will remain unchanged in the database and on the product detail's page.
 
-# Reviews
+Valid data:
+- Review text can be null; however if adding text, text should be between 3 and 255 characters.
+- Star rating should be an integer between 1 and 5.
 
-# 
