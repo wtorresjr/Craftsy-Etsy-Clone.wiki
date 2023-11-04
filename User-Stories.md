@@ -137,8 +137,15 @@ Valid data:
 * If a user clicks on the heart icon to unfavorite a product, a pop-up will appear at the bottom of the page notifying the user that the selected product was unfavorited; however, the product will still remain on the favorites page allowing the user to still favorite or unfavorite that same product. It is only until the user refreshes the page that the product is removed from the favorites page if the user does not re-favorite that product.
 
 
-
-
-
 # Shopping Cart
+## View Shopping Cart
+* When a user clicks on the shopping cart icon (located at the nav bar) and has products in the shopping cart, the user will be redirected to the user's shopping cart page, which will display a list of the items to be bought.
+* When a user hovers over the shopping cart icon and has products in the shopping cart, a drop-down will appear displaying the number of cart items, the products (price and shop name), and an "x" icon on the top-right of each product tile to allow the user to remove a product from their cart. A user would also be able to see the subtotal of the cart items, as well as a "View cart & check out" button.
+* When a user clicks on the shopping cart icon and the cart is empty, the user will be redirected to a page that will display the text "Your Cart Is Empty."
+* When a user clicks on the "View cart & check out" button, the user will be redirected to /cart, which will have all of the cart items' details displayed on the left-side of the page. These details include the product's name, the product's price a drop-down for selecting the quantity of the product, a "Remove" button, a "Save for later" button. On the right-side of the page, the user should be able to select their mode of payment, view their shopping cart's total, the subtotal, the estimated shipping fee, and a button with the text "Proceed to Checkout" that when clicked, would redirect the user to the checkout page.
+
+
+## Add to Shopping Cart
+## Remove from Shopping Cart
+
 
