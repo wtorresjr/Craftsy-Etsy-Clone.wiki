@@ -89,19 +89,16 @@ Valid data:
 - Preview image URL cannot be null and must have a .jpeg, .jpg, or .png extension.
 
 
-
-
-
-
-
-
-
-
-
-
 # Reviews
-
 ## Create 
+* As an authenticated user (but NOT the owner of the selected product) and as long as the user did not create a review for a specific product, the product detail's page will have a "Create Review" button available to them. 
+* When the create review button is clicked, a modal will pop up which will prompt the user to input their review and star rating of the product. The "Leave Review Button" will be disabled until a user selects the number of stars to rate the product.
+
+Valid data:
+- Review text can be null; however if adding text, text should be between 3 and 255 characters.
+- Star rating should be an integer between 1 and 5.
+
+
 
 # Reviews
 
