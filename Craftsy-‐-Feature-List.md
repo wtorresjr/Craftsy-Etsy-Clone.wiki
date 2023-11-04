@@ -1,6 +1,5 @@
 Welcome to the Craftsy-Etsy-Clone wiki!
 
-
 ## **New account creation Log in, log out, and guest/demo login:**
 
 * Users can sign up, log in, and log out.
@@ -44,6 +43,7 @@ _Authenticated:_
 
 ## **Favorites**
 
+_Authenticated / Authorized Users:_
 * Users should be able to view all of their favorite products.
 * Users should be able to favorite products.
 * Users should be able to delete products from their favorites.
