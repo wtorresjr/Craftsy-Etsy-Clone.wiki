@@ -57,7 +57,9 @@ an add to cart button, and a view details button that would take the user to the
 
 ## Create Products
 * While on the shop's page, the user will be redirected to /products/new and would be able to create a product by filling out a form that requires the product's name, description, price, quantity, and images (including preview image).
-* Once the user clicks the "Create Product" button, the product will be added to the database, and will be listed on the user's shop manager page as well as the product's page.
+* When redirected to the create product form page, placeholders will be displayed on fields to direct users to input data that meet the validation requirements listed below. The create product button will also be disabled until all fields are populated with data that meets the validation requirements.
+* Once the user clicks the "Create Product" button and if validations pass, the product will be added to the database, and will be listed on the user's shop manager page as well as the product's page.
+* Once the user clicks the "Create Product" button and validations fail, the user will be prompted with the validation requirements below
 
 Valid data:
 - Product name must be between 3 and 50 characters.
