@@ -40,7 +40,7 @@ an add to cart button, and a view details button that would take the user to the
   * If I click on the search bar a the top page, I would be able to search for a product by keyword and be directed to a list of products related to that keyword.
 
 
-#Product Details
+# Product Details
 * When I'm on the /products/:id page I want to be able to view the product's details including all images, name, description, price, reviews, the average review rating, view the name of the seller:
   * If I click on the seller name, I can view the sellers shop and view all the products they have listed.
   * If I click on the add to cart button, the product will be added to my cart.
