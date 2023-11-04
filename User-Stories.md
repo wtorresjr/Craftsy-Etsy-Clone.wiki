@@ -35,6 +35,8 @@
 * When I'm on the /products I want to be able to view all products with the product preview image, price:
   * If I hover over the product, I can view the product name, price, and I can favorite the product when clicking the heart icon.
   * If I click on an individual product, I will be redirected the /products/<int:id> to view the product details.
+  * If I click on the "Quick Shop" button of a product, a modal will pop up with a preview of that product's details, customization options, an add to cart button, and an
+
  
 
 #Product Details
