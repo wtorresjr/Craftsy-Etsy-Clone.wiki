@@ -1,5 +1,3 @@
-Welcome to the Craftsy-Etsy-Clone wiki!
-
 ## **New account creation Log in, log out, and guest/demo login:**
 
 * Users can sign up, log in, and log out.
