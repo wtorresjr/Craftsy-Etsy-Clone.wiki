@@ -35,9 +35,10 @@
 * When I'm on the /products I want to be able to view all products with the product preview image, price:
   * If I hover over the product, I can view the product name, price, and I can favorite the product when clicking the heart icon.
   * If I click on an individual product, I will be redirected the /products/<int:id> to view the product details.
-  * If I click on the "Quick Shop" button of a product, a modal will pop up with a preview of that product's details, customization options, an add to cart button, and an
+  * If I click on the "Quick Shop" button of a product, a modal will pop up with a preview of that product's details, customization options, 
+an add to cart button, and a view details button that would take the user to the product's detail page.
+  * If I click on the search bar a the top page, I would be able to search for a product by keyword and be directed to a list of products related to that keyword.
 
- 
 
 #Product Details
 * When I'm on the /products/:id page I want to be able to view the product's details including all images, name, description, price, reviews, the average review rating, view the name of the seller:
@@ -47,6 +48,7 @@
 * As a logged in user, when I'm on the /products/:id page I want to be able to view the product's details including all images, name, description, price, reviews, the average review rating, view the name of the seller:
   * If I click on the heart icon, the product will be added to my favorites page. Clicking on the heart icon again will remove the product from my favorites page. 
   * If I click on the add a review button, a review modal will appear. 
+
 
 # Reviews
 
