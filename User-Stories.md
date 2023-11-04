@@ -50,6 +50,20 @@ an add to cart button, and a view details button that would take the user to the
   * If I click on the add a review button, a review modal will appear. 
 
 
+## Create Products
+* As an authenticated and authorized user, a "shop manager" button will appear on the nav bar.
+* Upon clicking the shop manager button, the user will be taken to their shop's page.
+
+
+
+
+
+
+
+
+
+
+
 # Reviews
 
 ## Create 
