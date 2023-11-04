@@ -51,9 +51,40 @@ an add to cart button, and a view details button that would take the user to the
   * If I click on the add a review button, a review modal will appear. 
 
 
-## Create Products
+# Shop Manager
 * As an authenticated and authorized user, a "shop manager" button will appear on the nav bar.
 * Upon clicking the shop manager button, the user will be taken to their shop's page.
+
+## Create Products
+* While on the shop's page, the user will be redirected to /products/new and would be able to create a product by filling out a form that requires the product's name, description, price, quantity, and images (including preview image).
+* Once the user clicks the "Create Product" button, the product will be added to the database, and will be listed on the user's shop manager page as well as the product's page.
+
+Valid data:
+- Product name must be between 3 and 50 characters.
+- Product description must be between 3 and 255 characters.
+- Quantity must be an integer greater than 0 .
+- Price must be a float number greater than 0.
+- Preview image URL cannot be null and must have a .jpeg, .jpg, or .png extension.
+
+
+## Delete Products
+* When a user clicks on the "Delete Product" button a modal pops up prompting the user to choose whether to delete the product or keep the product. 
+* If a user chooses to delete the product, the modal will close and the product will be removed from the database, the shop manager's page, and the product's page.
+* If a user chooses to keep the product, the modal will close and the product will remain on the database, the shop manager's page, and the product's page.
+
+## Update Products
+* When a user clicks on the "Update Product" button the user will be redirected to /products/<int:id>/edit which reuses the create product form and populates the fields with existing data of the product to which the user is able to change the data in any of those fields. The "Update" button will also be disabled when the user is first redirected to the update product page.
+* If a user chooses to change the data on any of the fields, the update button will be enabled.
+* If the user changes data on any of the fields but does not meet the validation criteria, the update button will remain disabled.
+* If a user does not choose to change the data, the update button will remain disabled.
+
+Valid data:
+- Product name must be between 3 and 50 characters.
+- Product description must be between 3 and 255 characters.
+- Quantity must be an integer greater than 0 .
+- Price must be a float number greater than 0.
+- Preview image URL cannot be null and must have a .jpeg, .jpg, or .png extension.
+
 
 
 
