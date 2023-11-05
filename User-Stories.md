@@ -49,13 +49,13 @@
   * I can log out of my account and be redirected to the `/home` route so that I can easily log out to keep my information secure.
 
 ***
-# Products
+## Products
 
-## Feature: View Products
+### Feature: View Products
 
-* As a site visitor or authenticated user, I want to be able to see a grid view of all of the products with a thumbnail image, product name, average star rating, average number of reviews, price, and a "Quick Shop" button.
+* As a site visitor or logged in user, I want to be able to see a grid view of all of the products with a thumbnail image, product name, average star rating, average number of reviews, price, and a "Quick Shop" button.
 
-  #### The following should be displayed / occur when I am on the `/products` route:
+  #### The following should be displayed/occur when I am on the `/products` route:
 
     * If I hover over a product tile, a heart icon appears on the top-right corner of the product's thumbnail image which would allow me to favorite the product when clicked.
     * If I click on a product tile, I will be redirected to the `/products/<int:id>` route to view that product's details.
@@ -65,20 +65,24 @@
     * When the "Add to cart" button is clicked, a new modal appears with the text "1 item added to cart" at the top of the modal, the product's thumbnail image, name, and price at the center of the modal, and a "View cart & check out" button (which would redirect the user to the checkout page when clicked) at the bottom of the modal.
 
 ***
-# Product Details
+## Product Details
 
-## Feature: View Products
+### Feature: View Products
 
-#### When I am on product's details page, I want to be able to view the product's details including all images, name, description, price, reviews, the average review rating, and the seller's shop name:
-
+#### As a site visitor, the following should be displayed/occur when I am on a product's detail page (`/products/<int:id>` route):
+  * I should be able to see the selected product's details which includes its name, description, price, reviews, the average star rating, the average number of reviews, the seller's shop name, and all of its images.
   * If I click on the seller's shop name, I am redirected to the seller's shop page and can view all of the products they have listed.
-  * If I click on the add to cart button, the product will be added to my cart.
-  * If I try to leave a review without being logged in, a modal will appear instructing me to log in or sign up if I do not have an account.
+  * An "Add to cart" button should be displayed on the page that when clicked, the selected product will be added to my cart.
+ * An "Add a review" button should be displayed on the page that when clicked, a modal will appear instructing me to log in or sign up if I do not have an account.
 
-#### As a logged in user, when I'm on the `/products/<int:id>` page I want to be able to view the product's details including all images, name, description, price, reviews, the average review rating, view the name of the seller:
 
-  * If I click on the heart icon, the product will be added to my favorites page. Clicking on the heart icon again will remove the product from my favorites page. 
-  * If I click on the add a review button, a review modal will appear. 
+#### As a logged in user, the following should be displayed/occur when I am on a product's detail page (`/products/<int:id>` route):
+  * I should be able to see the selected product's details which includes its name, description, price, reviews, the average star rating, the average number of reviews, the seller's shop name, and all of its images.
+  * If I click on the seller's shop name, I am redirected to the seller's shop page and can view all of the products they have listed.
+  * An "Add to cart" button should be displayed on the page that when clicked, the selected product will be added to my cart.
+  * An "Add a review" button should be displayed on the page that when clicked, a review modal will appear.
+  * A heart icon should appear at the upper-right corner of the selected product's preview image that when clicked, the product will be added to my favorites page. If the heart icon is clicked again, the product should be removed from my favorites page. 
+
 
 ***
 # Shop Manager
