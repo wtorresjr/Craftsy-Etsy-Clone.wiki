@@ -36,7 +36,7 @@
 
 ### Feature: Demo User
 * As an unregistered and unauthorized user, I would like an easy to find and clear button on both the /signup and /login pages to allow me to visit the site as a guest without signing up or logging in.
-  * When I'm on either the */signup* or */login* pages:
+  * When I am on either the */signup* or */login* pages:
     * I can click on a Demo User button to log me in and allow me access as a normal user so that I can test the site's features and functionality without needing to stop and enter credentials.
 
 
@@ -60,8 +60,8 @@
 ***
 # Product Details
 ## View Products
-* When I'm on the /products/:id page I want to be able to view the product's details including all images, name, description, price, reviews, the average review rating, view the name of the seller:
-  * If I click on the seller name, I can view the sellers shop and view all the products they have listed.
+* When I am on product's details page, I want to be able to view the product's details including all images, name, description, price, reviews, the average review rating, and the seller's shop name:
+  * If I click on the seller's shop name, I am redirected to the seller's shop page and can view all of the products they have listed.
   * If I click on the add to cart button, the product will be added to my cart.
   * If I try to leave a review without being logged in, a modal will appear instructing me to log in or sign up if I do not have an account.
 * As a logged in user, when I'm on the /products/:id page I want to be able to view the product's details including all images, name, description, price, reviews, the average review rating, view the name of the seller:
