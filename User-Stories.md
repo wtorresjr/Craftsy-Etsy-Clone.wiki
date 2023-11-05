@@ -178,16 +178,19 @@
 ## Shopping Cart
 
 ### Feature: View Shopping Cart
-#### As a site visitor or logged in user, one of the following would occur when I click on the shopping cart icon (located at the navigation bar):
-    *  If I do not have any products in my shopping cart, I will be redirected to a page that displays the text “Your cart is empty.” with a link below it that says “Discover something unique to fill it up”. When I click on this link, I should be redirected to the `/products` route.
-    * If I have products in my shopping cart, I will be redirected to my shopping cart page (`/cart` route), which displays a list of the items to be bought.
+
+#### As a site visitor or logged in user, one of the following would occur when I click on the shopping cart icon (located on the navigation bar):
+
+*  If I do not have any products in my shopping cart, I will be redirected to a page that displays the text “Your cart is empty.” with a link below it that says “Discover something unique to fill it up”. When I click on this link, I should be redirected to the `/products` route.
+* If I have products in my shopping cart, I will be redirected to my shopping cart page (`/cart` route), which displays a list of the items to be bought.
 
 #### As a site visitor or logged in user, one of the following would occur when I hover over the shopping cart icon:
-    * If I do not have any products in my shopping cart, a non-clickable text “Cart” will appear below the shopping cart icon and disappear when I am no longer hovering over the icon.
-    * If I have products in my shopping cart, a drop-down will appear displaying the number of cart items, the products (product’s price and product’s name), and an "x" button on the top-right corner of each product tile that would allow me to remove the selected product from the cart. I should also be able to see the subtotal of the cart items, as well as a "View cart & check out" button.
-        * When I click on the "View cart & check out" button, I will be redirected to the `/cart` route, which will have all of the cart items' details displayed on the left-side of the page. These details include the product's name, the product's price, a drop-down for selecting the quantity of the product, a "Remove" button, and a "Save for later" button. On the right-side of the page, I should be able to select my mode of payment, see my shopping cart's total, the subtotal, the estimated shipping fee, and a button with the text "Proceed to Checkout".
-        * As a site user, clicking on the "Proceed to Checkout" button will cause a modal to appear, prompting me to either "Continue as a guest", sign in, or register an account.
-        * As an authorized user, clicking on the "Proceed to Checkout" button will redirect me to the checkout page.
+
+* If I do not have any products in my shopping cart, a non-clickable text “Cart” will appear below the shopping cart icon and disappear when I am no longer hovering over the icon.
+* If I have products in my shopping cart, a drop-down will appear displaying the number of cart items, the products (product’s price and product’s name), and an "x" button on the top-right corner of each product tile that would allow me to remove the selected product from the cart. I should also be able to see the subtotal of the cart items, as well as a "View cart & check out" button.
+  * When I click on the "View cart & check out" button, I will be redirected to the `/cart` route, which will have all of the cart items' details displayed on the left-side of the page. These details include the product's name, the product's price, a drop-down for selecting the quantity of the product, a "Remove" button, and a "Save for later" button. On the right-side of the page, I should be able to select my mode of payment, see my shopping cart's total, the subtotal, the estimated shipping fee, and a button with the text "Proceed to Checkout".
+  * As a site user, clicking on the "Proceed to Checkout" button will cause a modal to appear, prompting me to either "Continue as a guest", sign in, or register an account.
+  * As a logged in user, clicking on the "Proceed to Checkout" button will redirect me to the checkout page.
 
 <br>
 
@@ -203,7 +206,7 @@
 
 ### Feature: View Favorites
 
-* As a logged in user, I should see a Favorites button (represented by a heart icon) and a User Menu button(represented by a circular profile icon) in the navigation bar.
+* As a logged in user, I should see a Favorites button (represented by a heart icon) and a User Menu button(represented by a circular profile icon) on the navigation bar.
 * If I click on the Favorites button, I will be redirected to the `/current-user/favorites` route.
 * If I click on the User Menu button, a drop-down menu will appear where I can click on the "Favorites" option and be redirected to the `/current-user/favorites` route.
 * Once I am on my favorites page, I should see the heading "Favorite Items" with a count of the total number of favorited items alongside it. I should also see a grid view of all of my favorite products and each tile should display the product's name, price, as well as a heart icon on the upper-right corner of the tile so that the product can be unfavorited or re-favorited when clicked. Additionally, a search bar specific to filtering through my favorite products should be displayed above the favorite products grid.
