@@ -5,6 +5,7 @@
 * As a site visitor or authenticated user, I want to see a logo in the upper-left area of every page so that I know which site I'm on.
 * As a site visitor or authenticated user, when I click the logo, I want to return to the home page.
 * As a site visitor or authenticated user, I want to see the name of the application in the browser tab so that I can quickly find this app when I have other tabs open.
+* As a site visitor or authenticated user, I want to see a search bar in the center of the header so that I can search for a product by name or keyword.
 * As a site visitor, I want quick access to the "Sign in" button in the upper-right area of every page (actions/flow is in the Log In feature).
 * As a site visitor, I want to see a shopping cart icon to the right of the "Sign in" button of every page so that I have immediate access to my shopping cart.
 * As an authenticated user, I no longer want to see the "Sign in" button and instead have access to a Favorites button (represented by a heart icon), Shop Manager button (represented by a storefront icon), and a User menu (represented by a circular profile icon).
