@@ -36,7 +36,7 @@
 
   * When I am on either the `/signup` or `/login` pages:
 
-    * I can click on a Demo User button to log me in and allow me access as a normal user so that I can test the site's features and functionality without needing to stop and enter credentials.
+  * I can click on a Demo User button to log me in and allow me access as a normal user so that I can test the site's features and functionality without needing to stop and enter credentials.
 
 
 ### Feature: Log Out
@@ -45,7 +45,7 @@
 
   * While on any page of the site:
 
-    * I can log out of my account and be redirected to the `/home` route so that I can easily log out to keep my information secure.
+  * I can log out of my account and be redirected to the `/home` route so that I can easily log out to keep my information secure.
 
 ***
 # Products
