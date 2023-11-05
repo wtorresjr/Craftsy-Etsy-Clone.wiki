@@ -4,7 +4,7 @@
 
 ### All endpoints that require authentication
 
-##### All endpoints that require a user to be logged in:
+`All endpoints that require a user to be logged in:`
 
 - Request: Endpoints that require authentication
 
@@ -25,7 +25,7 @@
 
 ### All endpoints that require proper authorization
 
-##### All endpoints that require authentication and the current user does not have the correct role(s) or permission(s):
+`All endpoints that require authentication and the current user does not have the correct role(s) or permission(s):`
 
 - Request: endpoints that require proper authorization
 
@@ -46,7 +46,7 @@
 
 ### Get the Current User
 
-##### Returns the information about the current user that is logged in:
+`Returns the information about the current user that is logged in:`
 
 - Required Authentication: True
 
@@ -56,7 +56,7 @@
   - URL: `/current-user`
   - Body: None
 
-##### Successful response when there is a logged in user
+`Successful response when there is a logged in user`
 
 - Status Code: `200`
 
@@ -77,7 +77,7 @@
   }
   ```
 
-##### Successful response where there is no logged in user
+`Successful response where there is no logged in user`
 
 - Status Code: `200`
 
@@ -94,8 +94,8 @@
 
 ### Log In a User
 
-Logs in a current user with valid credentials and returns the current user's
-information.
+`Logs in a current user with valid credentials and returns the current user's
+information.`
 
 - Require Authentication: false
 - Request
@@ -113,7 +113,7 @@ information.
     }
     ```
 
-##### Successful Response
+`Successful Response`
 
 - Status Code: `200`
 - Headers:
@@ -132,7 +132,7 @@ information.
   }
   ```
 
-##### Error Response: Invalid credentials
+`Error Response: Invalid credentials`
 
 - Status Code: `401`
 - Headers:
@@ -145,7 +145,7 @@ information.
   }
   ```
 
-##### Error response: Body validation errors
+`Error response: Body validation errors`
 
 - Status Code: `400`
 - Headers:
@@ -164,8 +164,8 @@ information.
 
 ### Sign Up a User
 
-Creates a new user, logs them in as the current user, and returns the current
-user's information.
+`Creates a new user, logs them in as the current user, and returns the current
+user's information.`
 
 - Require Authentication: false
 - Request
@@ -186,7 +186,7 @@ user's information.
     }
     ```
 
-##### Successful Response
+`Successful Response`
 
 - Status Code: `200`
 - Headers:
@@ -205,7 +205,7 @@ user's information.
   }
   ```
 
-##### Error response: User already exists with the specified email
+`Error response: User already exists with the specified email`
 
 - Status Code: `500`
 - Headers:
@@ -221,7 +221,7 @@ user's information.
   }
   ```
 
-##### Error response: User already exists with the specified username
+`Error response: User already exists with the specified username`
 
 - Status Code: `500`
 - Headers:
@@ -237,7 +237,7 @@ user's information.
   }
   ```
 
-##### Error response: Body validation errors
+`Error response: Body validation errors`
 
 - Status Code: `400`
 - Headers:
@@ -260,7 +260,7 @@ user's information.
 
 ### Get all Products
 
-Returns all the products.
+`Returns all the products.`
 
 - Require Authentication: False
 
@@ -269,7 +269,7 @@ Returns all the products.
   - URL: `/products`
   - Body: none
 
-##### Successful Response
+`Successful Response`
 
 - Status Code: `200`
 - Headers:
@@ -301,7 +301,7 @@ Returns all the products.
   ```
 ### Get all Products created by the Current User
 
-Returns all the products created by the currently logged in user.
+`Returns all the products created by the currently logged in user.`
 
 - Require Authentication: True
 
@@ -310,7 +310,7 @@ Returns all the products created by the currently logged in user.
   - URL: `/products/current-user`
   - Body: none
 
-##### Successful Response
+`Successful Response`
 
 - Status Code: `200`
 - Headers:
