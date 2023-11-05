@@ -10,7 +10,7 @@
 
 - Error Response: Require authentication
 
-  - Status Code: 401
+  - Status Code: `401`
 
   - Headers:
     - Content-Type: application/json
@@ -30,7 +30,7 @@
 
 - Error Response: Require proper authorization
 
-  - Status Code: 403
+  - Status Code: `403`
 
   - Headers:
 
@@ -51,13 +51,13 @@
 
 - Request
   
-  - Method: GET
+  - Method: `GET`
   - URL: `/current-user`
   - Body: None
 
 ##### Successful response when there is a logged in user
 
-  - Status Code: 200
+  - Status Code: `200`
   
   - Headers: 
 
@@ -78,7 +78,7 @@
 
 ##### Successful response where there is no logged in user
 
-  - Status Code: 200
+  - Status Code: `200`
 
   - Headers:
 
@@ -97,7 +97,7 @@ information.
 
 * Require Authentication: false
 * Request
-  * Method: POST
+  * Method: `POST`
   * URL: `/login`
   * Headers:
     * Content-Type: application/json
@@ -110,8 +110,8 @@ information.
     }
     ```
 
-* Successful Response
-  * Status Code: 200
+##### Successful Response
+  * Status Code: `200`
   * Headers:
     * Content-Type: application/json
   * Body:
@@ -128,8 +128,8 @@ information.
     }
     ```
 
-* Error Response: Invalid credentials
-  * Status Code: 401
+##### Error Response: Invalid credentials
+  * Status Code: `401`
   * Headers:
     * Content-Type: application/json
   * Body:
@@ -140,8 +140,8 @@ information.
     }
     ```
 
-* Error response: Body validation errors
-  * Status Code: 400
+##### Error response: Body validation errors
+  * Status Code: `400`
   * Headers:
     * Content-Type: application/json
   * Body:
@@ -163,7 +163,7 @@ user's information.
 
 * Require Authentication: false
 * Request
-  * Method: POST 
+  * Method: `POST` 
   * URL: `/signup`
   * Headers:
     * Content-Type: application/json
@@ -179,8 +179,8 @@ user's information.
     }
     ```
 
-* Successful Response
-  * Status Code: 200
+##### Successful Response
+  * Status Code: `200`
   * Headers:
     * Content-Type: application/json
   * Body:
@@ -197,8 +197,8 @@ user's information.
     }
     ```
 
-* Error response: User already exists with the specified email
-  * Status Code: 500
+##### Error response: User already exists with the specified email
+  * Status Code: `500`
   * Headers:
     * Content-Type: application/json
   * Body:
@@ -212,8 +212,8 @@ user's information.
     }
     ```
 
-* Error response: User already exists with the specified username
-  * Status Code: 500
+##### Error response: User already exists with the specified username
+  * Status Code: `500`
   * Headers:
     * Content-Type: application/json
   * Body:
@@ -227,8 +227,8 @@ user's information.
     }
     ```
 
-* Error response: Body validation errors
-  * Status Code: 400
+##### Error response: Body validation errors
+  * Status Code: `400`
   * Headers:
     * Content-Type: application/json
   * Body:
