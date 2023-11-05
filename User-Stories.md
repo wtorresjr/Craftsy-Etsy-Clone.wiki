@@ -68,7 +68,7 @@
   * If I click on the heart icon, the product will be added to my favorites page. Clicking on the heart icon again will remove the product from my favorites page. 
   * If I click on the add a review button, a review modal will appear. 
 
-
+***
 # Shop Manager
 * As an authenticated and authorized user, a "shop manager" button will appear on the nav bar.
 * Upon clicking the shop manager button, the user will be taken to their shop's page.
@@ -106,7 +106,7 @@ Valid data:
 - Price must be a float number greater than 0.
 - Preview image URL cannot be null and must have a .jpeg, .jpg, or .png extension.
 
-
+***
 # Reviews
 
 ## View Reviews
@@ -137,7 +137,7 @@ Valid data:
 - Star rating should be an integer between 1 and 5.
 
 
-
+***
 # Favorites
 ## View Favorites
 * As an authenticated user, a "favorites" icon and a "profile" icon would appear on the nav.
