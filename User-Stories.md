@@ -67,7 +67,7 @@
 ***
 # Product Details
 
-## View Products
+## Feature: View Products
 
 #### When I am on product's details page, I want to be able to view the product's details including all images, name, description, price, reviews, the average review rating, and the seller's shop name:
 
@@ -86,7 +86,7 @@
 * As an authenticated and authorized user, a "shop manager" button will appear on the nav bar.
 * Upon clicking the shop manager button, the user will be taken to their shop's page.
 
-## Create Products
+## Feature: Create Products
 
 * While on the shop's page, the user will be redirected to `/products/new` and would be able to create a product by filling out a form that requires the product's name, description, price, quantity, and images (including preview image).
 * When redirected to the create product form page, placeholders will be displayed on fields to direct users to input data that meet the validation requirements listed below. The create product button will also be disabled until all fields are populated with data that meets the validation requirements.
@@ -102,13 +102,13 @@
 - Preview image URL cannot be null and must have a .jpeg, .jpg, or .png extension.
 
 
-## Delete Products
+## Feature: Delete Products
 
 * When a user clicks on the "Delete Product" button a modal pops up prompting the user to choose whether to delete the product or keep the product. 
 * If a user chooses to delete the product, the modal will close and the product will be removed from the database, the shop manager's page, and the product's page.
 * If a user chooses to keep the product, the modal will close and the product will remain on the database, the shop manager's page, and the product's page.
 
-## Update Products
+## Feature: Update Products
 
 * When a user clicks on the "Update Product" button the user will be redirected to `/products/<int:id>`edit which reuses the create product form and populates the fields with existing data of the product to which the user is able to change the data in any of those fields. The "Update" button will also be disabled when the user is first redirected to the update product page.
 * If a user chooses to change the data on any of the fields, the update button will be enabled.
@@ -127,10 +127,10 @@
 ***
 # Reviews
 
-## View Reviews
+## Feature: View Reviews
 * When the user is on a product detail's page, a list of all of the reviews for that product will be displayed.
 
-## Create Reviews
+## Feature: Create Reviews
 
 * As an authenticated user (but NOT the owner of the selected product) and as long as the user did not create a review for a specific product, the product detail's page will have a "Create Review" button available to them. 
 * When the create review button is clicked, a modal will pop up which will prompt the user to input their review and star rating of the product. The "Leave Review Button" will be disabled until a user selects the number of stars to rate the product.
@@ -140,14 +140,14 @@
 - Review text can be null; however if adding text, text should be between 3 and 255 characters.
 - Star rating should be an integer between 1 and 5.
 
-## Delete Reviews
+## Feature: Delete Reviews
 
 * While a user is on a product's detail page and the user had created a review for that product, a "Delete Review" button will be displayed below that user's review.
 * When a user clicks on the "Delete Review" button a modal pops up prompting the user to choose whether to delete their review or keep their review. 
 * If a user chooses to delete their review, the modal will close and the review will be removed from the database the product's detail page.
 * If a user chooses to keep the review, the modal will close and the review will remain on the database and the product's detail page.
 
-## Update Reviews
+## Feature: Update Reviews
 
 * While a user is on a product's detail page and the user had created a review for that product, an "Update Review" button will be displayed below that user's review.
 * If the user chooses to update their review by clicking on the "Update Review" button, a modal will pop up with the review text and star rating fields populated with the previous data.
@@ -163,20 +163,20 @@
 ***
 # Favorites
 
-## View Favorites
+## Feature: View Favorites
 
 * As an authenticated user, a "favorites" icon and a "profile" icon would appear on the nav.
 * Upon clicking the favorites icon, the user will be redirected to `/current-user/favorites`.
 * Upon clicking the profile icon, a drop-down menu will appear where the user can click on the favorites section and be redirected to `/current-user/favorites`.
 * Once the user has been redirected to their favorites page, a list of all of their favorite products will be displayed on the page, a count of the total number of products favorited, and a search bar specific to filtering through their favorite products at the top of the page.
 
-## Add to Favorites
+## Feature: Add to Favorites
 
 * When a user hovers over a product's tile, a heart icon will appear on the top-right corner of the product image.
 * If the user is authenticated and clicks the heart icon, the product will be added to the user's favorites page and to the database.
 * If the user is not logged in and clicks the heart icon, a modal will appear prompting the user to log in or sign up for an account.
 
-## Remove from Favorites
+## Feature: Remove from Favorites
 
 * When a user hovers over a favorited product tile, a heart icon will appear at the top right corner of the tile which would allow the user to unfavorite the product if clicked.
 * If a user clicks on the heart icon to unfavorite a product, a pop-up will appear at the bottom of the page notifying the user that the selected product was unfavorited; however, the product will still remain on the favorites page allowing the user to still favorite or unfavorite that same product. It is only until the user refreshes the page that the product is removed from the favorites page if the user does not re-favorite that product.
@@ -184,7 +184,7 @@
 ***
 # Shopping Cart
 
-## View Shopping Cart
+## Feature: View Shopping Cart
 * As a site visitor or authenticated user, one of the following would occur when I click on the shopping cart icon (located at the navigation bar):
     *  If I do not have any products in my shopping cart, I will be redirected to a page that displays the text “Your cart is empty.” with a link below it that says “Discover something unique to fill it up”. When I click on this link, I should be redirected to the `/products` route.
     * If I have products in my shopping cart, I will be redirected to my shopping cart page (`/cart` route), which displays a list of the items to be bought.
@@ -197,7 +197,7 @@
 
 
 
-## Add to Shopping Cart
-## Remove from Shopping Cart
+## Feature: Add to Shopping Cart
+## Feature: Remove from Shopping Cart
 
 
