@@ -36,7 +36,7 @@
 
 * As an unregistered and unauthorized user, I would like an easy to find and clear button on both the `/signup` and `/login` pages to allow me to visit the site as a guest without signing up or logging in.
 
-  #### When I am on either the `/signup` or `/login` pages:
+  #### When I'm on either the `/signup` or `/login` pages:
 
   * I can click on a Demo User button to log me in and allow me access as a normal user so that I can test the site's features and functionality without needing to stop and enter credentials.
 
@@ -208,11 +208,11 @@
 
 ### Feature: Remove from Shopping Cart
 
-#### When I am hovering over the shopping cart button (located on the navigation bar):
+#### When I'm hovering over the shopping cart button (located on the navigation bar):
 * As a site visitor or logged in user, I should see a list of my shopping cart items in a drop-down with an "x" button on the upper-right corner of each product.
 * If I click on a product's "x" button, the product should be removed from my shopping cart and from the database.
 
-#### When I am on my shopping cart's page:
+#### When I'm on my shopping cart's page:
 * As a site visitor or logged in user, I should see a "Remove" button directly below each product's thumbnail image.
 * If I click on a product's "Remove" button, the product should be removed from my shopping cart and from the database.
 
