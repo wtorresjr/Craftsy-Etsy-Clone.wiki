@@ -154,7 +154,7 @@ Valid data:
 * When a user hovers over a favorited product tile, a heart icon will appear at the top right corner of the tile which would allow the user to unfavorite the product if clicked.
 * If a user clicks on the heart icon to unfavorite a product, a pop-up will appear at the bottom of the page notifying the user that the selected product was unfavorited; however, the product will still remain on the favorites page allowing the user to still favorite or unfavorite that same product. It is only until the user refreshes the page that the product is removed from the favorites page if the user does not re-favorite that product.
 
-
+***
 # Shopping Cart
 ## View Shopping Cart
 * When a user clicks on the shopping cart icon (located at the nav bar) and has products in the shopping cart, the user will be redirected to the user's shopping cart page, which will display a list of the items to be bought.
