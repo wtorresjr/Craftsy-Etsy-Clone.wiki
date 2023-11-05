@@ -244,7 +244,7 @@
 ### Feature: Remove from Favorites
 
 * As a site visitor or logged in user, when I hover over a product's tile on the products page (`/products` route), a heart icon will appear on the upper-right corner of the product image.
-  * As a logged in user, if I click on the heart icon again of an already favorited product, the product will become unfavorited. This will cause a pop-up to display at the bottom of the page with the text "Removed from Favorites" while also removing the product from my favorites page and from the database.
+  * As a logged in user, if I click on the heart icon of an already favorited product, the product will become unfavorited. This will cause a pop-up to display at the bottom of the page with the text "Removed from Favorites" while also removing the product from my favorites page and from the database.
 
 * As a logged in user and while on my favorites page, I can unfavorite a product by clicking on its heart icon. When I do this, the product will continue to remain on my favorites page and I will maintain the ability to favorite or unfavorite the selected product by clicking on the heart icon. It is only after I refresh the page that the product is removed from my favorites page if I do not re-favorite the product.
 
