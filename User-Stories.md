@@ -5,12 +5,13 @@
 
 ### Feature: Sign Up
 * As an unregistered and unauthorized user, I want to be able to sign up for the website via a sign-up form.
-  * When I'm on the `/signup` page:
+
+    #### When I'm on the `/signup` page:
 
     * I would like to be able to enter my first name, last name, email, username, and preferred password on a clearly laid out form.
     * I would like the website to log me in upon successful completion of the sign-up form so that I can seamlessly access the site's functionality
 
-  * When I enter invalid data on the sign-up form:
+  #### When I enter invalid data on the sign-up form:
     * I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries (except my password) so that I can try again without needing to refill form fields I entered valid data into.
 
 
@@ -18,13 +19,13 @@
 
 * As a registered and unauthorized user, I want to be able to log in to the website via a log-in form.
 
-  * When I'm on the `/login` page:
+  #### When I'm on the `/login` page:
 
     * I would like to be able to enter my email or username and password on a clearly laid out form.
     * I would like the website to log me in upon successful completion of the log-in form.
     * So that I can seamlessly access the site's functionality
 
-  * When I enter invalid data on the log-in form:
+  #### When I enter invalid data on the log-in form:
 
     * I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries (except my password).
     * So that I can try again without needing to refill form fields I entered valid data into.
@@ -34,7 +35,7 @@
 
 * As an unregistered and unauthorized user, I would like an easy to find and clear button on both the `/signup` and `/login` pages to allow me to visit the site as a guest without signing up or logging in.
 
-  * When I am on either the `/signup` or `/login` pages:
+  #### When I am on either the `/signup` or `/login` pages:
 
   * I can click on a Demo User button to log me in and allow me access as a normal user so that I can test the site's features and functionality without needing to stop and enter credentials.
 
@@ -43,7 +44,7 @@
 
 * As a logged in user, I want to see a "Sign out" option within the User menu so that I am immediately logged out of my account when I click it.
 
-  * While on any page of the site:
+  #### While on any page of the site:
 
   * I can log out of my account and be redirected to the `/home` route so that I can easily log out to keep my information secure.
 
@@ -54,7 +55,7 @@
 
 * As a site visitor or authenticated user, I want to be able to see a grid view of all of the products with a thumbnail image, product name, average star rating, average number of reviews, price, and a "Quick Shop" button.
 
-  * The following should be displayed / occur when I am on the `/products` route:
+  #### The following should be displayed / occur when I am on the `/products` route:
 
     * If I hover over a product tile, a heart icon appears on the top-right corner of the product's thumbnail image which would allow me to favorite the product when clicked.
     * If I click on a product tile, I will be redirected to the `/products/<int:id>` route to view that product's details.
@@ -68,13 +69,13 @@
 
 ## View Products
 
-* When I am on product's details page, I want to be able to view the product's details including all images, name, description, price, reviews, the average review rating, and the seller's shop name:
+#### When I am on product's details page, I want to be able to view the product's details including all images, name, description, price, reviews, the average review rating, and the seller's shop name:
 
   * If I click on the seller's shop name, I am redirected to the seller's shop page and can view all of the products they have listed.
   * If I click on the add to cart button, the product will be added to my cart.
   * If I try to leave a review without being logged in, a modal will appear instructing me to log in or sign up if I do not have an account.
 
-* As a logged in user, when I'm on the `/products/<int:id>` page I want to be able to view the product's details including all images, name, description, price, reviews, the average review rating, view the name of the seller:
+#### As a logged in user, when I'm on the `/products/<int:id>` page I want to be able to view the product's details including all images, name, description, price, reviews, the average review rating, view the name of the seller:
 
   * If I click on the heart icon, the product will be added to my favorites page. Clicking on the heart icon again will remove the product from my favorites page. 
   * If I click on the add a review button, a review modal will appear. 
