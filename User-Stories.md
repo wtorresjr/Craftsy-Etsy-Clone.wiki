@@ -85,25 +85,28 @@
 
 
 ***
-# Shop Manager
+## Shop Manager
 
-* As an authenticated and authorized user, a "shop manager" button will appear on the nav bar.
-* Upon clicking the shop manager button, the user will be taken to their shop's page.
+* As an authenticated and authorized user, a shop manager button (represented by a storefront icon) will appear on the navigation bar.
+* Upon clicking the shop manager button, I should be redirected to my shop's page.
 
-## Feature: Create Products
+### Feature: Create A Product
 
-* While on the shop's page, the user will be redirected to `/products/new` and would be able to create a product by filling out a form that requires the product's name, description, price, quantity, and images (including preview image).
-* When redirected to the create product form page, placeholders will be displayed on fields to direct users to input data that meet the validation requirements listed below. The create product button will also be disabled until all fields are populated with data that meets the validation requirements.
-* Once the user clicks the "Create Product" button and if validations pass, the product will be added to the database, and will be listed on the user's shop manager page as well as the product's page.
-* Once the user clicks the "Create Product" button and validations fail, the user will be prompted with the validation requirements below
+#### The following should be displayed/occur when I am on my shop's page:
+* I should be able to see a grid view of all of my listings with a product thumbnail image, product name, average star rating, average number of reviews, and price.
+* A "Create a listing" button should be displayed on the page that when clicked, it will redirect me to the `/products/new` route where I can create a listing by filling out a form that requires input on the following fields: name, description, price, quantity, and preview image URL.
 
-### Valid data:
+* When redirected to the "Create a listing" form page, placeholders will be displayed on form fields that will direct me to input data that meet the validation requirements listed below. The "Create Listing" button located at the bottom of the form page will also be disabled until all fields are populated with data that meets the validation requirements.
+* When I click on the "Create Listing" button and if validations pass, the product will be added to the database, my shop manager page, and the product's page.
+* When I click on the "Create Listing" button and if validations fail, I will see validation error messages alongside each input that did not pass. The "Create Listing" button will also be disabled until the validation errors are resolved.
 
-- Product name must be between 3 and 50 characters.
-- Product description must be between 3 and 255 characters.
+##### Valid data:
+
+- Product name must have a length between 3 and 50 characters.
+- Product description must have a length between 3 and 255 characters.
 - Quantity must be an integer greater than 0 .
 - Price must be a float number greater than 0.
-- Preview image URL cannot be null and must have a .jpeg, .jpg, or .png extension.
+- Preview image URL cannot be null and must have a .jpeg, .jpg, or .png filename extension.
 
 
 ## Feature: Delete Products
