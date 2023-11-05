@@ -178,10 +178,11 @@
 ## Shopping Cart
 
 ### Feature: View Shopping Cart
-* As a site visitor or authenticated user, one of the following would occur when I click on the shopping cart icon (located at the navigation bar):
+#### As a site visitor or logged in user, one of the following would occur when I click on the shopping cart icon (located at the navigation bar):
     *  If I do not have any products in my shopping cart, I will be redirected to a page that displays the text “Your cart is empty.” with a link below it that says “Discover something unique to fill it up”. When I click on this link, I should be redirected to the `/products` route.
     * If I have products in my shopping cart, I will be redirected to my shopping cart page (`/cart` route), which displays a list of the items to be bought.
-* As a site visitor or authenticated user, one of the following would occur when I hover over the shopping cart icon:
+
+#### As a site visitor or logged in user, one of the following would occur when I hover over the shopping cart icon:
     * If I do not have any products in my shopping cart, a non-clickable text “Cart” will appear below the shopping cart icon and disappear when I am no longer hovering over the icon.
     * If I have products in my shopping cart, a drop-down will appear displaying the number of cart items, the products (product’s price and product’s name), and an "x" button on the top-right corner of each product tile that would allow me to remove the selected product from the cart. I should also be able to see the subtotal of the cart items, as well as a "View cart & check out" button.
         * When I click on the "View cart & check out" button, I will be redirected to the `/cart` route, which will have all of the cart items' details displayed on the left-side of the page. These details include the product's name, the product's price, a drop-down for selecting the quantity of the product, a "Remove" button, and a "Save for later" button. On the right-side of the page, I should be able to select my mode of payment, see my shopping cart's total, the subtotal, the estimated shipping fee, and a button with the text "Proceed to Checkout".
