@@ -5,7 +5,7 @@
 
 ### Feature: Sign Up
 * As an unregistered and unauthorized user, I want to be able to sign up for the website via a sign-up form.
-  * When I'm on the /signup page:
+  * When I'm on the `/signup` page:
     * I would like to be able to enter my first name, last name, email, username, and preferred password on a clearly laid out form.
     * I would like the website to log me in upon successful completion of the sign-up form so that I can seamlessly access the site's functionality
   * When I enter invalid data on the sign-up form:
@@ -14,7 +14,7 @@
 
 ### Feature: Log In
 * As a registered and unauthorized user, I want to be able to log in to the website via a log-in form.
-  * When I'm on the /login page:
+  * When I'm on the `/login` page:
     * I would like to be able to enter my email or username and password on a clearly laid out form.
     * I would like the website to log me in upon successful completion of the log-in form.
     * So that I can seamlessly access the site's functionality
@@ -24,23 +24,23 @@
 
 
 ### Feature: Demo User
-* As an unregistered and unauthorized user, I would like an easy to find and clear button on both the /signup and /login pages to allow me to visit the site as a guest without signing up or logging in.
-  * When I am on either the */signup* or */login* pages:
+* As an unregistered and unauthorized user, I would like an easy to find and clear button on both the `/signup` and `/login` pages to allow me to visit the site as a guest without signing up or logging in.
+  * When I am on either the `/signup` or `/login` pages:
     * I can click on a Demo User button to log me in and allow me access as a normal user so that I can test the site's features and functionality without needing to stop and enter credentials.
 
 
 ### Feature: Log Out
 * As a logged in user, I want to see a "Sign out" option within the User menu so that I am immediately logged out of my account when I click it.
   * While on any page of the site:
-    * I can log out of my account and be redirected to the */home* route so that I can easily log out to keep my information secure.
+    * I can log out of my account and be redirected to the `/home` route so that I can easily log out to keep my information secure.
 
 ***
 # Products
 ## Feature: View Products
 * As a site visitor or authenticated user, I want to be able to see a grid view of all of the products with a thumbnail image, product name, average star rating, average number of reviews, price, and a "Quick Shop" button.
-  * The following should be displayed/occur when I am on the */products* route:
+  * The following should be displayed / occur when I am on the `/products` route:
     * If I hover over a product tile, a heart icon appears on the top-right corner of the product's thumbnail image which would allow me to favorite the product when clicked.
-    * If I click on a product tile, I will be redirected to the */products/<int:id>* route to view that product's details.
+    * If I click on a product tile, I will be redirected to the `/products/<int:id>` route to view that product's details.
     * If I click on the "Quick Shop" button, which is located at the bottom of each product tile, a modal will pop up with a preview of that product's details which include the product's price, average star rating, average number of reviews, and the product seller's shop name. I should also see a "View details" button and an "Add to cart" button at the bottom of the modal.
       * When the product seller's shop name is clicked, I am redirected to the seller's shop page.
       * When the "View details" button is clicked, I am redirected to the product's detail page.
@@ -53,7 +53,7 @@
   * If I click on the seller's shop name, I am redirected to the seller's shop page and can view all of the products they have listed.
   * If I click on the add to cart button, the product will be added to my cart.
   * If I try to leave a review without being logged in, a modal will appear instructing me to log in or sign up if I do not have an account.
-* As a logged in user, when I'm on the /products/:id page I want to be able to view the product's details including all images, name, description, price, reviews, the average review rating, view the name of the seller:
+* As a logged in user, when I'm on the `/products/<int:id>` page I want to be able to view the product's details including all images, name, description, price, reviews, the average review rating, view the name of the seller:
   * If I click on the heart icon, the product will be added to my favorites page. Clicking on the heart icon again will remove the product from my favorites page. 
   * If I click on the add a review button, a review modal will appear. 
 
@@ -63,7 +63,7 @@
 * Upon clicking the shop manager button, the user will be taken to their shop's page.
 
 ## Create Products
-* While on the shop's page, the user will be redirected to /products/new and would be able to create a product by filling out a form that requires the product's name, description, price, quantity, and images (including preview image).
+* While on the shop's page, the user will be redirected to `/products/new` and would be able to create a product by filling out a form that requires the product's name, description, price, quantity, and images (including preview image).
 * When redirected to the create product form page, placeholders will be displayed on fields to direct users to input data that meet the validation requirements listed below. The create product button will also be disabled until all fields are populated with data that meets the validation requirements.
 * Once the user clicks the "Create Product" button and if validations pass, the product will be added to the database, and will be listed on the user's shop manager page as well as the product's page.
 * Once the user clicks the "Create Product" button and validations fail, the user will be prompted with the validation requirements below
@@ -82,7 +82,7 @@ Valid data:
 * If a user chooses to keep the product, the modal will close and the product will remain on the database, the shop manager's page, and the product's page.
 
 ## Update Products
-* When a user clicks on the "Update Product" button the user will be redirected to /products/<int:id>/edit which reuses the create product form and populates the fields with existing data of the product to which the user is able to change the data in any of those fields. The "Update" button will also be disabled when the user is first redirected to the update product page.
+* When a user clicks on the "Update Product" button the user will be redirected to `/products/<int:id>`edit which reuses the create product form and populates the fields with existing data of the product to which the user is able to change the data in any of those fields. The "Update" button will also be disabled when the user is first redirected to the update product page.
 * If a user chooses to change the data on any of the fields, the update button will be enabled.
 * If the user changes data on any of the fields but does not meet the validation criteria, the update button will remain disabled.
 * If a user does not choose to change the data, the update button will remain disabled.
@@ -130,8 +130,8 @@ Valid data:
 # Favorites
 ## View Favorites
 * As an authenticated user, a "favorites" icon and a "profile" icon would appear on the nav.
-* Upon clicking the favorites icon, the user will be redirected to /current-user/favorites.
-* Upon clicking the profile icon, a drop-down menu will appear where the user can click on the favorites section and be redirected to /current-user/favorites.
+* Upon clicking the favorites icon, the user will be redirected to `/current-user/favorites`.
+* Upon clicking the profile icon, a drop-down menu will appear where the user can click on the favorites section and be redirected to `/current-user/favorites`.
 * Once the user has been redirected to their favorites page, a list of all of their favorite products will be displayed on the page, a count of the total number of products favorited, and a search bar specific to filtering through their favorite products at the top of the page.
 
 ## Add to Favorites
@@ -149,7 +149,7 @@ Valid data:
 * When a user clicks on the shopping cart icon (located at the nav bar) and has products in the shopping cart, the user will be redirected to the user's shopping cart page, which will display a list of the items to be bought.
 * When a user hovers over the shopping cart icon and has products in the shopping cart, a drop-down will appear displaying the number of cart items, the products (price and shop name), and an "x" icon on the top-right of each product tile to allow the user to remove a product from their cart. A user would also be able to see the subtotal of the cart items, as well as a "View cart & check out" button.
 * When a user clicks on the shopping cart icon and the cart is empty, the user will be redirected to a page that will display the text "Your Cart Is Empty."
-* When a user clicks on the "View cart & check out" button, the user will be redirected to /cart, which will have all of the cart items' details displayed on the left-side of the page. These details include the product's name, the product's price a drop-down for selecting the quantity of the product, a "Remove" button, a "Save for later" button. On the right-side of the page, the user should be able to select their mode of payment, view their shopping cart's total, the subtotal, the estimated shipping fee, and a button with the text "Proceed to Checkout" that when clicked, would redirect the user to the checkout page.
+* When a user clicks on the "View cart & check out" button, the user will be redirected to `/cart`, which will have all of the cart items' details displayed on the left-side of the page. These details include the product's name, the product's price a drop-down for selecting the quantity of the product, a "Remove" button, a "Save for later" button. On the right-side of the page, the user should be able to select their mode of payment, view their shopping cart's total, the subtotal, the estimated shipping fee, and a button with the text "Proceed to Checkout" that when clicked, would redirect the user to the checkout page.
 
 
 ## Add to Shopping Cart
