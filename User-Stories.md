@@ -1,6 +1,5 @@
 # User Stories
 
-***
 ## Users 
 
 ### Feature: Sign Up
@@ -14,6 +13,7 @@
   #### When I enter invalid data on the sign-up form:
     * I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries (except my password) so that I can try again without needing to refill form fields I entered valid data into.
 
+<br>
 
 ### Feature: Log In
 
@@ -30,6 +30,7 @@
     * I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries (except my password).
     * So that I can try again without needing to refill form fields I entered valid data into.
 
+<br>
 
 ### Feature: Demo User
 
@@ -39,6 +40,7 @@
 
   * I can click on a Demo User button to log me in and allow me access as a normal user so that I can test the site's features and functionality without needing to stop and enter credentials.
 
+<br>
 
 ### Feature: Log Out
 
@@ -47,6 +49,7 @@
   #### While on any page of the site:
 
   * I can log out of my account and be redirected to the `/home` route so that I can easily log out to keep my information secure.
+
 
 ***
 ## Products
@@ -107,6 +110,7 @@
 - Price must be a float number greater than 0.
 - Preview image URL cannot be null and must have a .jpeg, .jpg, or .png filename extension.
 
+<br>
 
 ### Feature: Delete A Product
 #### The following should be displayed/occur when I am on my shop manager's page:
@@ -114,6 +118,7 @@
 * If I choose to delete the product, the modal will close and the product will be removed from the database, my shop manager's page, and the product's page.
 * If I choose to keep the product, the modal will close and the product will remain on the database, my shop manager's page, and the product's page.
 
+<br>
 
 ### Feature: Update A Product
 #### The following should be displayed/occur when I am on my shop manager's page:
@@ -138,6 +143,8 @@
 * As a site visitor or logged in user, I should see a list of all of the reviews for a specific product located below its preview image on its details page (`/products/<int:id>` route).
 * When viewing each review, I should see the reviewer's star rating, review text, review image (if any), first name and/or last name, as well as the date that the review was created.
 
+<br>
+
 ### Feature: Create A Review
 * As a logged in user (but NOT the owner of the selected product) and as long as I do not have an existing review for the selected product, a "Create A Review" button will be visible on the product's details page.
 * If I click on the "Create A Review" button, a modal will appear prompting me to input my review text and star rating of the selected product. The "Post Review" Button, which is located at the bottom of the modal, will be disabled until I select a star rating for the product.
@@ -146,6 +153,7 @@
 - Review text can be null; however if adding text, text must have a length between 3 and 255 characters.
 - Star rating must be an integer between 1 and 5.
 
+<br>
 
 ### Feature: Delete A Review
 * As a logged in user, and if I had created a review for a product, a "Delete Review" button should be displayed alongside my review on the selected product's details page.
@@ -153,6 +161,7 @@
 * If I choose to delete my review, the modal will close and my review will be removed from the database and the product's details page.
 * If I choose to keep my review, the modal will close and the review will remain on the database and the product's details page.
 
+<br>
 
 ### Feature: Update A Review
 * As a logged in user, and if I had created a review for a product, an "Update Review" button should be displayed alongside my review on the selected product's details page.
@@ -179,8 +188,12 @@
         * As a site user, clicking on the "Proceed to Checkout" button will cause a modal to appear, prompting me to either "Continue as a guest", sign in, or register an account.
         * As an authorized user, clicking on the "Proceed to Checkout" button will redirect me to the checkout page.
 
+<br>
 
 ### Feature: Add to Shopping Cart
+
+<br>
+
 ### Feature: Remove from Shopping Cart
 
 
@@ -194,11 +207,15 @@
 * Upon clicking the profile icon, a drop-down menu will appear where the user can click on the favorites section and be redirected to `/current-user/favorites`.
 * Once the user has been redirected to their favorites page, a list of all of their favorite products will be displayed on the page, a count of the total number of products favorited, and a search bar specific to filtering through their favorite products at the top of the page.
 
+<br>
+
 ### Feature: Add to Favorites
 
 * When a user hovers over a product's tile, a heart icon will appear on the top-right corner of the product image.
 * If the user is authenticated and clicks the heart icon, the product will be added to the user's favorites page and to the database.
 * If the user is not logged in and clicks the heart icon, a modal will appear prompting the user to log in or sign up for an account.
+
+<br>
 
 ### Feature: Remove from Favorites
 
