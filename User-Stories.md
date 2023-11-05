@@ -135,35 +135,34 @@
 ## Reviews
 
 ### Feature: View Reviews
-* When the user is on a product detail's page, a list of all of the reviews for that product will be displayed.
+* As a site visitor or logged in user, I should see a list of all of the reviews for a specific product located below its preview image on its details page (`/products/<int:id>` route).
+* When viewing each review, I should see the reviewer's star rating, review text, review image (if any), first name and/or last name, as well as the date that the review was created.
 
 ### Feature: Create A Review
-
-* As an authenticated user (but NOT the owner of the selected product) and as long as the user did not create a review for a specific product, the product detail's page will have a "Create Review" button available to them. 
-* When the create review button is clicked, a modal will pop up which will prompt the user to input their review and star rating of the product. The "Leave Review Button" will be disabled until a user selects the number of stars to rate the product.
+* As a logged in user (but NOT the owner of the selected product) and as long as I do not have an existing review for the selected product, a "Create A Review" button will be visible on the product's details page.
+* If I click on the "Create A Review" button, a modal will appear prompting me to input my review text and star rating of the selected product. The "Post Review" Button, which is located at the bottom of the modal, will be disabled until I select a star rating for the product.
 
 ##### Valid data:
-
-- Review text can be null; however if adding text, text should be between 3 and 255 characters.
-- Star rating should be an integer between 1 and 5.
+- Review text can be null; however if adding text, text must have a length between 3 and 255 characters.
+- Star rating must be an integer between 1 and 5.
 
 
 ### Feature: Delete A Review
-* While a user is on a product's detail page and the user had created a review for that product, a "Delete Review" button will be displayed below that user's review.
-* When a user clicks on the "Delete Review" button a modal pops up prompting the user to choose whether to delete their review or keep their review. 
-* If a user chooses to delete their review, the modal will close and the review will be removed from the database the product's detail page.
-* If a user chooses to keep the review, the modal will close and the review will remain on the database and the product's detail page.
+* As a logged in user, and if I had created a review for a product, a "Delete Review" button should be displayed alongside my review on the selected product's details page.
+* If I click on the "Delete Review" button, a modal appears prompting me to choose whether to delete or keep my review. 
+* If I choose to delete my review, the modal will close and my review will be removed from the database and the product's details page.
+* If I choose to keep my review, the modal will close and the review will remain on the database and the product's details page.
 
 
 ### Feature: Update A Review
-* While a user is on a product's detail page and the user had created a review for that product, an "Update Review" button will be displayed below that user's review.
-* If the user chooses to update their review by clicking on the "Update Review" button, a modal will pop up with the review text and star rating fields populated with the previous data.
-* If the user clicks on the "Update" button, the modal will close and the review will be updated in both the database and the product detail's page.
-* If the user clicks on the "Keep Review" button, the modal will close and the review will remain unchanged in the database and on the product detail's page.
+* As a logged in user, and if I had created a review for a product, an "Update Review" button should be displayed alongside my review on the selected product's details page.
+* If I click on the "Update Review" button, a modal will pop up with the review text and star rating fields pre-populated with the previous data.
+* If I click on the "Update" button, which is located at the bottom of the modal, the modal will close and the review will be updated in both the database and the product's details page.
+* If I click on the "Cancel" button, the modal will close and the review will remain unchanged in the database and on the product's details page.
 
 ##### Valid data:
-- Review text can be null; however if adding text, text should be between 3 and 255 characters.
-- Star rating should be an integer between 1 and 5.
+- Review text can be null; however if adding text, text must have a length between 3 and 255 characters.
+- Star rating must be an integer between 1 and 5.
 
 
 ***
