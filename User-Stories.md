@@ -65,7 +65,7 @@
     * If I click on the "Quick Shop" button, which is located at the bottom of each product tile, a modal will pop up with a preview of that product's details which include the product's price, average star rating, average number of reviews, and the product seller's shop name. I should also see a "View details" button and an "Add to cart" button at the bottom of the modal.
     * When the product seller's shop name is clicked, I am redirected to the seller's shop page.
     * When the "View details" button is clicked, I am redirected to the product's detail page.
-    * When the "Add to cart" button is clicked, a new modal appears with the text "1 item added to cart" at the top of the modal, the product's thumbnail image, name, and price at the center of the modal, and a "View cart & check out" button (which would redirect the user to the checkout page when clicked) at the bottom of the modal.
+    * When the "Add to cart" button is clicked, a new modal appears with the text "1 item added to cart" at the top of the modal, the product's thumbnail image, name, and price at the center of the modal, and a "View cart & check out" button (which would redirect me to the checkout page when clicked) at the bottom of the modal.
 
 ***
 ## Product Details
@@ -196,9 +196,25 @@
 
 ### Feature: Add to Shopping Cart
 
+#### When I'm on the `/products` page:
+* As a site visitor or logged in user, I should see a "Quick Shop" button located at the bottom of each product tile.
+* When I click on the "Quick Shop" button, a modal will pop up with an "Add to cart" button. If I click this button, a new modal appears with the text "1 item added to cart" at the top of the modal, the product's thumbnail image, name, and price at the center of the modal, and a "View cart & check out" button (which would redirect me to the checkout page when clicked) at the bottom of the modal.
+
+#### When I'm on the `/products/<int:id>` page:
+* As a site visitor or logged in user, I should see an "Add to cart" button on the right side of the page.
+* If I click on the "Add to cart" button, a modal appears with the text "1 item added to cart", an 80px x 60px preview image of the product just left of the text, as well as a "Keep Shopping" button and a "View cart & check out" button (which would redirect me to the checkout page when clicked) below the text.
+
 <br>
 
 ### Feature: Remove from Shopping Cart
+
+#### When I am hovering over the shopping cart button (located on the navigation bar):
+* As a site visitor or logged in user, I should see a list of my shopping cart items in a drop-down with an "x" button on the upper-right corner of each product.
+* If I click on a product's "x" button, the product should be removed from my shopping cart and from the database.
+
+#### When I am on my shopping cart's page:
+* As a site visitor or logged in user, I should see a "Remove" button directly below each product's thumbnail image.
+* If I click on a product's "Remove" button, the product should be removed from my shopping cart and from the database.
 
 
 ***
