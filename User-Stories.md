@@ -202,25 +202,31 @@
 
 ### Feature: View Favorites
 
-* As an authenticated user, a "favorites" icon and a "profile" icon would appear on the nav.
-* Upon clicking the favorites icon, the user will be redirected to `/current-user/favorites`.
-* Upon clicking the profile icon, a drop-down menu will appear where the user can click on the favorites section and be redirected to `/current-user/favorites`.
-* Once the user has been redirected to their favorites page, a list of all of their favorite products will be displayed on the page, a count of the total number of products favorited, and a search bar specific to filtering through their favorite products at the top of the page.
+* As a logged in user, I should see a Favorites button (represented by a heart icon) and a User Menu button(represented by a circular profile icon) in the navigation bar.
+* If I click on the Favorites button, I will be redirected to the `/current-user/favorites` route.
+* If I click on the User Menu button, a drop-down menu will appear where I can click on the "Favorites" option and be redirected to the `/current-user/favorites` route.
+* Once I am on my favorites page, I should see the heading "Favorite Items" with a count of the total number of favorited items alongside it. I should also see a grid view of all of my favorite products and each tile should display the product's name, price, as well as a heart icon on the upper-right corner of the tile so that the product can be unfavorited or re-favorited when clicked. Additionally, a search bar specific to filtering through my favorite products should be displayed above the favorite products grid.
 
 <br>
 
 ### Feature: Add to Favorites
 
-* When a user hovers over a product's tile, a heart icon will appear on the top-right corner of the product image.
-* If the user is authenticated and clicks the heart icon, the product will be added to the user's favorites page and to the database.
-* If the user is not logged in and clicks the heart icon, a modal will appear prompting the user to log in or sign up for an account.
+* As a site visitor or logged in user, when I hover over a product's tile on the products page (`/products` route), a heart icon will appear on the upper-right corner of the product image.
+  * As a logged in user, clicking on the heart icon will cause a pop-up to display at the bottom of the page with the text "Saved to Favorites" while also adding the product to my favorites page and to the database.
+  * As a site visitor, clicking on the heart icon will cause a modal to appear prompting me to log in or sign up for an account.
+
+* As a site visitor or logged in user, I should see a heart icon on the upper-right corner of a product's preview image on its details page.
+  * As a logged in user, clicking on the heart icon will cause a pop-up to display at the bottom of the page with the text "Saved to Favorites" while also adding the product to my favorites page and to the database.
+  * As a site visitor, clicking on the heart icon will cause a modal to appear prompting me to log in or sign up for an account.
 
 <br>
 
 ### Feature: Remove from Favorites
 
-* When a user hovers over a favorited product tile, a heart icon will appear at the top right corner of the tile which would allow the user to unfavorite the product if clicked.
-* If a user clicks on the heart icon to unfavorite a product, a pop-up will appear at the bottom of the page notifying the user that the selected product was unfavorited; however, the product will still remain on the favorites page allowing the user to still favorite or unfavorite that same product. It is only until the user refreshes the page that the product is removed from the favorites page if the user does not re-favorite that product.
+* As a site visitor or logged in user, when I hover over a product's tile on the products page (`/products` route), a heart icon will appear on the upper-right corner of the product image.
+  * As a logged in user, if I click on the heart icon again of an already favorited product, the product will become unfavorited. This will cause a pop-up to display at the bottom of the page with the text "Removed from Favorites" while also removing the product from my favorites page and from the database.
+
+* As a logged in user and while on my favorites page, I can unfavorite a product by clicking on its heart icon. When I do this, the product will continue to remain on my favorites page and I will maintain the ability to favorite or unfavorite the selected product by clicking on the heart icon. It is only after I refresh the page that the product is removed from my favorites page if I do not re-favorite the product.
 
 
 
