@@ -94,9 +94,9 @@
 ### Feature: Create A Product
 #### The following should be displayed/occur when I am on my shop manager's page:
 * I should be able to see a grid view of all of my listings with a product thumbnail image, product name, average star rating, average number of reviews, and price.
-* A "Create a listing" button should be displayed on the page that when clicked, it will redirect me to the `/products/new` route where I can create a listing by filling out a form that requires input on the following fields: name, description, price, quantity, and preview image URL.
+* A "Create A Listing" button should be displayed on the page that when clicked, it will redirect me to the `/products/new` route where I can create a listing by filling out a form that requires input on the following fields: name, description, price, quantity, and preview image URL.
 
-* When redirected to the "Create a listing" form page, placeholders will be displayed on form fields that will direct me to input data that meet the validation requirements listed below. The "Create Listing" button located at the bottom of the form page will also be disabled until all fields are populated with data that meets the validation requirements.
+* When redirected to the "Create A Listing" form page, placeholders will be displayed on form fields that will direct me to input data that meet the validation requirements listed below. The "Create Listing" button located at the bottom of the form page will also be disabled until all fields are populated with data that meets the validation requirements.
 * When I click on the "Create Listing" button and if validations pass, the product will be added to the database, my shop manager page, and the product's page.
 * When I click on the "Create Listing" button and if validations fail, I will see validation error messages alongside each input that did not pass. The "Create Listing" button will also be disabled until the validation errors are resolved.
 
@@ -115,83 +115,61 @@
 * If I choose to keep the product, the modal will close and the product will remain on the database, my shop manager's page, and the product's page.
 
 
-## Feature: Update Products
+### Feature: Update A Product
 #### The following should be displayed/occur when I am on my shop manager's page:
-* When a user clicks on the "Update Product" button the user will be redirected to `/products/<int:id>`edit which reuses the create product form and populates the fields with existing data of the product to which the user is able to change the data in any of those fields. The "Update" button will also be disabled when the user is first redirected to the update product page.
-* If a user chooses to change the data on any of the fields, the update button will be enabled.
-* If the user changes data on any of the fields but does not meet the validation criteria, the update button will remain disabled.
-* If a user does not choose to change the data, the update button will remain disabled.
-* If a user selects the cancel button, the user will be redirected to the previous page and any data that was changed by the user will be reset back to the original product details data.
+* An "Update Product" button should be displayed alongside each product tile that when clicked, I will be redirected to the selected product's "Update Current Listing" form page. This form page reuses the "Create A Listing" form and has existing data of the product pre-populated into the form fields of which I can change to update my listing. The "Update Listing" button will also be disabled upon being redirected to this form page.
+* If I change any of the selected listing's data and meet validation criteria, the "Update Listing" button will be enabled.
+* If I change any of the selected listing's data but fail to meet validation criteria, the update button will remain disabled.
+* If I do not change any of the selected listing's data, the update button will remain disabled.
+* If I click on the "Cancel" button, I will be redirected to the previous page and any data that was changed will be reset to the original data of the product.
 
-### Valid data:
-
-- Product name must be between 3 and 50 characters.
-- Product description must be between 3 and 255 characters.
+##### Valid data:
+- Product name must have a length between 3 and 50 characters.
+- Product description must have a length between 3 and 255 characters.
 - Quantity must be an integer greater than 0 .
 - Price must be a float number greater than 0.
-- Preview image URL cannot be null and must have a .jpeg, .jpg, or .png extension.
+- Preview image URL cannot be null and must have a .jpeg, .jpg, or .png filename extension.
+
 
 ***
-# Reviews
+## Reviews
 
-## Feature: View Reviews
+### Feature: View Reviews
 * When the user is on a product detail's page, a list of all of the reviews for that product will be displayed.
 
-## Feature: Create Reviews
+### Feature: Create A Review
 
 * As an authenticated user (but NOT the owner of the selected product) and as long as the user did not create a review for a specific product, the product detail's page will have a "Create Review" button available to them. 
 * When the create review button is clicked, a modal will pop up which will prompt the user to input their review and star rating of the product. The "Leave Review Button" will be disabled until a user selects the number of stars to rate the product.
 
-### Valid data:
+##### Valid data:
 
 - Review text can be null; however if adding text, text should be between 3 and 255 characters.
 - Star rating should be an integer between 1 and 5.
 
-## Feature: Delete Reviews
 
+### Feature: Delete A Review
 * While a user is on a product's detail page and the user had created a review for that product, a "Delete Review" button will be displayed below that user's review.
 * When a user clicks on the "Delete Review" button a modal pops up prompting the user to choose whether to delete their review or keep their review. 
 * If a user chooses to delete their review, the modal will close and the review will be removed from the database the product's detail page.
 * If a user chooses to keep the review, the modal will close and the review will remain on the database and the product's detail page.
 
-## Feature: Update Reviews
 
+### Feature: Update A Review
 * While a user is on a product's detail page and the user had created a review for that product, an "Update Review" button will be displayed below that user's review.
 * If the user chooses to update their review by clicking on the "Update Review" button, a modal will pop up with the review text and star rating fields populated with the previous data.
 * If the user clicks on the "Update" button, the modal will close and the review will be updated in both the database and the product detail's page.
 * If the user clicks on the "Keep Review" button, the modal will close and the review will remain unchanged in the database and on the product detail's page.
 
-### Valid data:
-
+##### Valid data:
 - Review text can be null; however if adding text, text should be between 3 and 255 characters.
 - Star rating should be an integer between 1 and 5.
 
 
 ***
-# Favorites
+## Shopping Cart
 
-## Feature: View Favorites
-
-* As an authenticated user, a "favorites" icon and a "profile" icon would appear on the nav.
-* Upon clicking the favorites icon, the user will be redirected to `/current-user/favorites`.
-* Upon clicking the profile icon, a drop-down menu will appear where the user can click on the favorites section and be redirected to `/current-user/favorites`.
-* Once the user has been redirected to their favorites page, a list of all of their favorite products will be displayed on the page, a count of the total number of products favorited, and a search bar specific to filtering through their favorite products at the top of the page.
-
-## Feature: Add to Favorites
-
-* When a user hovers over a product's tile, a heart icon will appear on the top-right corner of the product image.
-* If the user is authenticated and clicks the heart icon, the product will be added to the user's favorites page and to the database.
-* If the user is not logged in and clicks the heart icon, a modal will appear prompting the user to log in or sign up for an account.
-
-## Feature: Remove from Favorites
-
-* When a user hovers over a favorited product tile, a heart icon will appear at the top right corner of the tile which would allow the user to unfavorite the product if clicked.
-* If a user clicks on the heart icon to unfavorite a product, a pop-up will appear at the bottom of the page notifying the user that the selected product was unfavorited; however, the product will still remain on the favorites page allowing the user to still favorite or unfavorite that same product. It is only until the user refreshes the page that the product is removed from the favorites page if the user does not re-favorite that product.
-
-***
-# Shopping Cart
-
-## Feature: View Shopping Cart
+### Feature: View Shopping Cart
 * As a site visitor or authenticated user, one of the following would occur when I click on the shopping cart icon (located at the navigation bar):
     *  If I do not have any products in my shopping cart, I will be redirected to a page that displays the text “Your cart is empty.” with a link below it that says “Discover something unique to fill it up”. When I click on this link, I should be redirected to the `/products` route.
     * If I have products in my shopping cart, I will be redirected to my shopping cart page (`/cart` route), which displays a list of the items to be bought.
@@ -203,8 +181,31 @@
         * As an authorized user, clicking on the "Proceed to Checkout" button will redirect me to the checkout page.
 
 
+### Feature: Add to Shopping Cart
+### Feature: Remove from Shopping Cart
 
-## Feature: Add to Shopping Cart
-## Feature: Remove from Shopping Cart
+
+***
+## Favorites
+
+### Feature: View Favorites
+
+* As an authenticated user, a "favorites" icon and a "profile" icon would appear on the nav.
+* Upon clicking the favorites icon, the user will be redirected to `/current-user/favorites`.
+* Upon clicking the profile icon, a drop-down menu will appear where the user can click on the favorites section and be redirected to `/current-user/favorites`.
+* Once the user has been redirected to their favorites page, a list of all of their favorite products will be displayed on the page, a count of the total number of products favorited, and a search bar specific to filtering through their favorite products at the top of the page.
+
+### Feature: Add to Favorites
+
+* When a user hovers over a product's tile, a heart icon will appear on the top-right corner of the product image.
+* If the user is authenticated and clicks the heart icon, the product will be added to the user's favorites page and to the database.
+* If the user is not logged in and clicks the heart icon, a modal will appear prompting the user to log in or sign up for an account.
+
+### Feature: Remove from Favorites
+
+* When a user hovers over a favorited product tile, a heart icon will appear at the top right corner of the tile which would allow the user to unfavorite the product if clicked.
+* If a user clicks on the heart icon to unfavorite a product, a pop-up will appear at the bottom of the page notifying the user that the selected product was unfavorited; however, the product will still remain on the favorites page allowing the user to still favorite or unfavorite that same product. It is only until the user refreshes the page that the product is removed from the favorites page if the user does not re-favorite that product.
+
+
 
 
