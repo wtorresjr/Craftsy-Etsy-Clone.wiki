@@ -39,6 +39,53 @@ All endpoints that require authentication and the current user does not have the
 >       "message": "Forbidden"
 >     }
 
+### Get the Current User
+
+Returns the information about the current user that is logged in.
+
+- Required Authentication: True
+
+- Request
+  
+  - Method: GET
+  - URL: /current-user
+  - Body: None
+
+- Successful response when there is a logged in user
+
+  - Status Code: 200
+  
+  - Headers: 
+
+    - Content-Type: application/json
+
+  - Body:
+>     {
+>        "user": {
+>          "id": 1,
+>          "firstName": "John",
+>          "lastName": "Smith",
+>          "email": "john.smith@gmail.com",
+>          "username": "JohnSmith"
+>         }
+>     }
+
+- Successful response where there is no logged in user
+
+  - Status Code: 200
+
+  - Headers:
+
+    - Content-Type: application/json
+
+  - Body:
+>     {
+>        "user": null
+>     }
+
+
+
+
 
 
 
