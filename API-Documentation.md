@@ -52,7 +52,7 @@
 - Request
   
   - Method: GET
-  - URL: /current-user
+  - URL: `/current-user`
   - Body: None
 
 ##### Successful response when there is a logged in user
@@ -98,7 +98,7 @@ information.
 * Require Authentication: false
 * Request
   * Method: POST
-  * URL: / login
+  * URL: `/login`
   * Headers:
     * Content-Type: application/json
   * Body:
@@ -164,7 +164,7 @@ user's information.
 * Require Authentication: false
 * Request
   * Method: POST 
-  * URL: / signup
+  * URL: `/signup`
   * Headers:
     * Content-Type: application/json
   * Body:
@@ -244,39 +244,3 @@ user's information.
       }
     }
     ```
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
