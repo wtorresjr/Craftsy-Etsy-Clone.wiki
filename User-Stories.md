@@ -1,16 +1,28 @@
 # User Stories
 
+## Application Header
+### Feature: Application Header
+* As a site visitor or authenticated user, I want to see a logo in the upper-left area of every page so that I know which site I'm on.
+* As a site visitor or authenticated user, when I click the logo, I want to return to the home page.
+* As a site visitor or authenticated user, I want to see the name of the application in the browser tab so that I can quickly find this app when I have other tabs open.
+* As a site visitor, I want quick access to the "Sign in" button in the upper-right area of every page (actions/flow is in the Log In feature).
+* As a site visitor, I want to see a shopping cart icon to the right of the "Sign in" button of every page so that I have immediate access to my shopping cart.
+* As an authenticated user, I no longer want to see the "Sign in" button and instead have access to a Favorites button (represented by a heart icon), Shop Manager button (represented by a storefront icon), and a User menu (represented by a circular profile icon).
+* As an authenticated user, I want to see a shopping cart icon in the upper-right area of every page (except for when I am on the "Create A Listing" form page) so that I have immediate access to my shopping cart.
+
+***
 ## Users 
-### Sign Up
+
+### Feature: Sign Up
 * As an unregistered and unauthorized user, I want to be able to sign up for the website via a sign-up form.
   * When I'm on the /signup page:
     * I would like to be able to enter my first name, last name, email, username, and preferred password on a clearly laid out form.
-    * I would like the website to log me in upon successful completion of the sign-up form.
-    * So that I can seamlessly access the site's functionality
+    * I would like the website to log me in upon successful completion of the sign-up form so that I can seamlessly access the site's functionality
   * When I enter invalid data on the sign-up form:
-    * I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries (except my password).
-    * So that I can try again without needing to refill form fields I entered valid data into.
-### Log In
+    * I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries (except my password) so that I can try again without needing to refill form fields I entered valid data into.
+
+
+### Feature: Log In
 * As a registered and unauthorized user, I want to be able to log in to the website via a log-in form.
   * When I'm on the /login page:
     * I would like to be able to enter my email or username and password on a clearly laid out form.
@@ -19,27 +31,32 @@
   * When I enter invalid data on the log-in form:
     * I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries (except my password).
     * So that I can try again without needing to refill form fields I entered valid data into.
-### Demo User
+
+
+### Feature: Demo User
 * As an unregistered and unauthorized user, I would like an easy to find and clear button on both the /signup and /login pages to allow me to visit the site as a guest without signing up or logging in.
   * When I'm on either the /signup or /login pages:
-    * I can click on a Demo User button to log me in and allow me access as a normal user.
-    * So that I can test the site's features and functionality without needing to stop and enter credentials.
-### Log Out
+    * I can click on a Demo User button to log me in and allow me access as a normal user so that I can test the site's features and functionality without needing to stop and enter credentials.
+
+
+### Feature: Log Out
 * As a logged in user, I want to log out via an easy to find log out button on the navigation bar.
   * While on any page of the site:
-    * I can log out of my account and be redirected to the /home page.
-    * So that I can easily log out to keep my information secure.
+    * I can log out of my account and be redirected to the /home page so that I can easily log out to keep my information secure.
 
+***
 # Products
-## View Products
-* When I'm on the /products I want to be able to view all products with the product preview image, price:
-  * If I hover over the product, I can view the product name, price, and I can favorite the product when clicking the heart icon.
-  * If I click on an individual product, I will be redirected the /products/<int:id> to view the product details.
-  * If I click on the "Quick Shop" button of a product, a modal will pop up with a preview of that product's details, customization options, 
-an add to cart button, and a view details button that would take the user to the product's detail page.
-  * If I click on the search bar a the top page, I would be able to search for a product by keyword and be directed to a list of products related to that keyword.
+## Feature: View Products
+* As a site visitor or authenticated user, I want to be able to see a grid view of all of the products with a thumbnail image, product name, average star rating, average number of reviews, price, and a "Quick Shop" button.
+  * The following should be displayed/occur when I am on the */products* route:
+    * If I hover over a product tile, a heart icon appears on the top-right corner of the product's thumbnail image which would allow me to favorite the product when clicked.
+    * If I click on a product tile, I will be redirected to the */products/<int:id>* route to view that product's details.
+    * If I click on the "Quick Shop" button, which is located at the bottom of each product tile, a modal will pop up with a preview of that product's details which include the product's price, average star rating, average number of reviews, and the product seller's shop name. I should also see a "View details" button and an "Add to cart" button at the bottom of the modal.
+      * When the product seller's shop name is clicked, I am redirected to the seller's shop page.
+      * When the "View details" button is clicked, I am redirected to the product's detail page.
+      * When the "Add to cart" button is clicked, a new modal appears with the text "1 item added to cart" at the top of the modal, the product's thumbnail image, name, and price at the center of the modal, and a "View cart & check out" button (which would redirect the user to the checkout page when clicked) at the bottom of the modal.
 
-
+***
 # Product Details
 ## View Products
 * When I'm on the /products/:id page I want to be able to view the product's details including all images, name, description, price, reviews, the average review rating, view the name of the seller:
