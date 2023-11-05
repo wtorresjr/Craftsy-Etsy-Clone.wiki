@@ -90,9 +90,9 @@
 * As an authenticated and authorized user, a shop manager button (represented by a storefront icon) will appear on the navigation bar.
 * Upon clicking the shop manager button, I should be redirected to my shop's page.
 
-### Feature: Create A Product
 
-#### The following should be displayed/occur when I am on my shop's page:
+### Feature: Create A Product
+#### The following should be displayed/occur when I am on my shop manager's page:
 * I should be able to see a grid view of all of my listings with a product thumbnail image, product name, average star rating, average number of reviews, and price.
 * A "Create a listing" button should be displayed on the page that when clicked, it will redirect me to the `/products/new` route where I can create a listing by filling out a form that requires input on the following fields: name, description, price, quantity, and preview image URL.
 
@@ -101,7 +101,6 @@
 * When I click on the "Create Listing" button and if validations fail, I will see validation error messages alongside each input that did not pass. The "Create Listing" button will also be disabled until the validation errors are resolved.
 
 ##### Valid data:
-
 - Product name must have a length between 3 and 50 characters.
 - Product description must have a length between 3 and 255 characters.
 - Quantity must be an integer greater than 0 .
@@ -109,14 +108,15 @@
 - Preview image URL cannot be null and must have a .jpeg, .jpg, or .png filename extension.
 
 
-## Feature: Delete Products
+### Feature: Delete A Product
+#### The following should be displayed/occur when I am on my shop manager's page:
+* A "Delete Product" button should be displayed alongside each product tile that when clicked, a modal will appear prompting me to choose whether to delete or keep the selected product.
+* If I choose to delete the product, the modal will close and the product will be removed from the database, my shop manager's page, and the product's page.
+* If I choose to keep the product, the modal will close and the product will remain on the database, my shop manager's page, and the product's page.
 
-* When a user clicks on the "Delete Product" button a modal pops up prompting the user to choose whether to delete the product or keep the product. 
-* If a user chooses to delete the product, the modal will close and the product will be removed from the database, the shop manager's page, and the product's page.
-* If a user chooses to keep the product, the modal will close and the product will remain on the database, the shop manager's page, and the product's page.
 
 ## Feature: Update Products
-
+#### The following should be displayed/occur when I am on my shop manager's page:
 * When a user clicks on the "Update Product" button the user will be redirected to `/products/<int:id>`edit which reuses the create product form and populates the fields with existing data of the product to which the user is able to change the data in any of those fields. The "Update" button will also be disabled when the user is first redirected to the update product page.
 * If a user chooses to change the data on any of the fields, the update button will be enabled.
 * If the user changes data on any of the fields but does not meet the validation criteria, the update button will remain disabled.
