@@ -567,3 +567,52 @@ Updates and returns an existing Product.
 
 # Reviews
 
+### Get all Reviews of the Current User
+
+Returns all the reviews written by the current user.
+
+* Require Authentication: true
+* Request
+  * Method: `GET`
+  * URL: `/api/current-user/reviews`
+  * Body: none
+
+* Successful Response
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "Reviews": [
+        {
+          "id": 1,
+          "user_id": 1,
+          "product_id": 1,
+          "review": "This was an awesome spot!",
+          "star_rating": 5,
+          "User": {
+            "id": 1,
+            "first_name": "John",
+            "last_name": "Smith"
+          },
+          "Product": {
+            "id": 1,
+            "name": "Daniels Lamp",
+            "description": "A cool lava lamp in blue with yellow wax."
+            "price": 19.99,
+            "preview_image_url": "http://product1-preview-image-url.jpg",
+            "user_id": 5
+          },
+          "Review_Images": [
+            {
+              "id": 1,
+              "image_url": "image url"
+            }
+          ]
+        }
+      ]
+    }
+    ```
+
