@@ -590,7 +590,7 @@ Returns all the reviews written by the current user.
           "id": 1,
           "user_id": 1,
           "product_id": 1,
-          "review": "This was an awesome spot!",
+          "review": "This lava lamp was so cool! I'm thinking about getting another.",
           "star_rating": 5,
           "User": {
             "id": 1,
