@@ -308,7 +308,7 @@ user's information.`
 
 - Request
   - Method: `GET`
-  - URL: `/products/current-user`
+  - URL: `api/products/current-user`
   - Body: none
 
 `Successful Response`
@@ -340,7 +340,7 @@ user's information.`
 
 - Request
   - Method: `GET`
-  - URL: `/products/<int:id>`
+  - URL: `api/products/<int:id>`
   - Body: none
 
 `Successful Response`
@@ -401,7 +401,7 @@ user's information.`
 
 - Request
   - Method: `POST`
-  - URL: `/products`
+  - URL: `api/products`
   - Body:
     ```json
     {
@@ -470,7 +470,7 @@ user's information.`
 * Require proper authorization: Product must belong to the current user
 * Request
   * Method: `DELETE`
-  * URL: `/products/<int:id>`
+  * URL: `api/products/<int:id>`
   * Body: none
 
 * `Successful Response`
