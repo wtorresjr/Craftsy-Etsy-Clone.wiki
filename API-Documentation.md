@@ -406,9 +406,9 @@ user's information.`
     ```json
     {
       "name": "Dot Painting",
-      "description": "White 24 x 36 canvas with a beautiful hand painted black dot in the center.",
-      "price": 199.99,
-      "preview_image_url": "http://new-product-preview1.jpg"
+      "description": "Hand painted black dot on 24 x 36 white canvas.",
+      "price": 2999.99,
+      "preview_image_url": "http://product2-preview-image-url.jpg"
     }
     ```
 
