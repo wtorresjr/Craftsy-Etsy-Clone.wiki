@@ -460,3 +460,39 @@ user's information.`
       }
     }
     ```
+
+### Delete a Product
+
+`Deletes an existing Product.`
+
+* Require Authentication: true
+
+* Require proper authorization: Product must belong to the current user
+* Request
+  * Method: `DELETE`
+  * URL: `/products/<int:id>`
+  * Body: none
+
+* `Successful Response`
+  * Status Code: `200`
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "message": "Successfully deleted"
+    }
+    ```
+
+* `Error response: Couldn't find a Product with the specified id`
+  * Status Code: `404`
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "message": "Product couldn't be found"
+    }
+    ```
