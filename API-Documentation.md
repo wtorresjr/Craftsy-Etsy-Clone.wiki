@@ -460,7 +460,7 @@ user's information.`
       }
     }
     ```
-### Edit a Product
+## Edit a Product
 
 Updates and returns an existing Product.
 
@@ -529,7 +529,7 @@ Updates and returns an existing Product.
     }
     ```
 
-### Delete a Product
+## Delete a Product
 
 `Deletes an existing Product.`
 
@@ -567,7 +567,7 @@ Updates and returns an existing Product.
 
 # Reviews
 
-### Get all Reviews of the Current User
+## Get all Reviews of the Current User
 
 Returns all the reviews written by the current user.
 
