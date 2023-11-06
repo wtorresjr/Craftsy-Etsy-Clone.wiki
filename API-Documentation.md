@@ -564,3 +564,6 @@ Updates and returns an existing Product.
       "message": "Product couldn't be found"
     }
     ```
+
+# Reviews
+
