@@ -2,7 +2,7 @@
 
 ## User Authentication / Authorization
 
-### All endpoints that require authentication
+## All endpoints that require authentication
 
 `All endpoints that require a user to be logged in:`
 
@@ -23,7 +23,7 @@
     }
     ```
 
-### All endpoints that require proper authorization
+## All endpoints that require proper authorization
 
 `All endpoints that require authentication and the current user does not have the correct role(s) or permission(s):`
 
@@ -44,7 +44,7 @@
     }
     ```
 
-### Get the Current User
+## Get the Current User
 
 `Returns the information about the current user that is logged in:`
 
@@ -92,7 +92,7 @@
   }
   ```
 
-### Log In a User
+## Log In a User
 
 `Logs in a current user with valid credentials and returns the current user's
 information.`
@@ -162,7 +162,7 @@ information.`
   }
   ```
 
-### Sign Up a User
+## Sign Up a User
 
 `Creates a new user, logs them in as the current user, and returns the current
 user's information.`
@@ -256,9 +256,9 @@ user's information.`
   }
   ```
 
-## Products
+# Products
 
-### Get all Products
+## Get all Products
 
 `Returns all the products.`
 
@@ -300,7 +300,7 @@ user's information.`
   }
   ```
 
-### Get all Products created by the Current User
+## Get all Products created by the Current User
 
 `Returns all the products created by the currently logged in user.`
 
@@ -332,7 +332,7 @@ user's information.`
   }
   ```
 
-### Get details of a Product by id
+## Get details of a Product by id
 
 `Returns the details of a product by its id.`
 
@@ -393,7 +393,7 @@ user's information.`
       "message": "Product couldn't be found"
     }
     ```
-### Create a Product
+## Create a Product
 
 `Creates and returns a new Product.`
 
