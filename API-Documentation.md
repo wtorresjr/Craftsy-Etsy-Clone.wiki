@@ -299,6 +299,7 @@ user's information.`
     ]
   }
   ```
+
 ### Get all Products created by the Current User
 
 `Returns all the products created by the currently logged in user.`
@@ -330,3 +331,132 @@ user's information.`
     ]
   }
   ```
+
+### Get details of a Product by id
+
+`Returns the details of a product by its id.`
+
+- Require Authentication: False
+
+- Request
+  - Method: `GET`
+  - URL: `/products/<int:id>`
+  - Body: none
+
+`Successful Response`
+
+- Status Code: `200`
+- Headers:
+
+  - Content-Type: application/json
+
+- Body:
+
+  ```json
+  {
+      "id": 1,
+      "name": "Daniels Lamp",
+      "description": "A cool lava lamp in blue with yellow wax."
+      "price": 19.99,
+      "preview_image_url": "http://product1-preview-image-url.jpg",
+      "user_id": 5
+      "Product_Images":[
+        {
+          "id": 1,
+          "image_url": "http://product1-image-2.jpg",
+        },
+        {
+          "id": 2,
+          "image_url": "http://product1-image-3.jpg",
+        },
+      ],
+      "Seller":{
+        "id": 5,
+        "first_name": "John",
+        "last_name": "Smith",
+        "email:": "johnsmith@email.com"
+      }
+  }
+  ```
+
+  `Error Response: Couldn't find a Product with the specified id.`
+
+  - Status Code: `404`
+
+  - Header:
+
+    - Content-Type: application/json
+
+  - Body:
+    ```json
+    {
+      "message": "Product couldn't be found"
+    }
+    ```
+### Create a Product
+
+`Creates and returns a new Product.`
+
+- Require Authentication: True
+
+- Request
+  - Method: `POST`
+  - URL: `/products`
+  - Body:
+    ```json
+    {
+      "name": "Dot Painting",
+      "description": "White 24 x 36 canvas with a beautiful hand painted black dot in the center.",
+      "price": 199.99,
+      "preview_image_url": "http://new-product-preview1.jpg"
+    }
+    ```
+
+`Successful Response`
+
+- Status Code: `201`
+- Headers:
+
+  - Content-Type: application/json
+
+- Body:
+  ```json
+  {
+     "id": 2,
+      "name": "Dot Painting",
+      "description": "Hand painted black dot on 24 x 36 white canvas.",
+      "price": 2999.99,
+      "preview_image_url": "http://product2-preview-image-url.jpg",
+      "user_id": 5,
+      //If multiple images added...
+      "Product_Images":[
+        {
+          "id": 3,
+          "image_url": "http://product1-image-4.jpg",
+        },
+        {
+          "id": 4,
+          "image_url": "http://product1-image-5.jpg",
+        },
+      ]
+  }
+  ```
+
+  `Error Response: Body validation error`
+
+  - Status Code: `400`
+  - Header: 
+    - Content-Type: application/json
+  
+  - Body:
+    ```json
+    {
+    "message": "Bad Request", // (or "Validation error"),
+    "errors": {
+    "name": "name is required",
+    "description": "description is required" or "Description must be between 3 and 255 characters.",
+    "price": "Price is required" or "Price must be a valid number",
+    "preview_image_url": "Preview image is required" or "Preview image must be .jpg, .jpeg or .png format."
+      }
+    }
+    ```
