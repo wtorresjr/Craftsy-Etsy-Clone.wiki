@@ -63,6 +63,7 @@ column name | data type | details
 id | integer | not null, primary key
 product_id | integer | not null, foreign key( products.id )
 user_id | integer | not null, foreign key ( users.id )
+is_purchased | boolean | not null
 created_at | datetime | not null
 updated_at | datetime | not null
 
