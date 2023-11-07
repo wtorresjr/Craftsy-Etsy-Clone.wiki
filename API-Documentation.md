@@ -616,6 +616,47 @@ user's information.`
     }
     ```
 
+## Get all Reviews by a Spot's id
+
+`Returns all the reviews that belong to a spot specified by id.`
+
+* Require Authentication: false
+* Request
+  * Method: `GET`
+  * URL: `/api/products/<int:id>/reviews`
+  * Body: none
+
+* Successful Response
+  * Status Code: `200`
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "Reviews": [
+        {
+          "id": 1,
+          "user_id": 1,
+          "product_id": 1,
+          "review": "This was an awesome lightsaber!",
+          "star_rating": 5,
+          "User": {
+            "id": 1,
+            "firstName": "John",
+            "lastName": "Smith"
+          },
+          "ReviewImages": [
+            {
+              "id": 1,
+              "image_url": "image url"
+            }
+          ],
+        }
+      ]
+    }
+    ```
+
 ## Create a Review for a Product based on the Product's id
 
 `Create and return a new review for a product specified by id.`
