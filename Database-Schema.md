@@ -1,5 +1,5 @@
-<img width="1220" alt="Craftsy_DB_schema" src="https://github.com/wtorresjr/Craftsy-Etsy-Clone/assets/122242426/84fc7ed8-c487-42f8-8b60-284d43c49fee">
 
+<img width="1220" alt="Craftsy_DB_Schema" src="https://github.com/wtorresjr/Craftsy-Etsy-Clone/assets/122242426/975e2a36-554f-4de4-b78a-421bcc4e906e">
 ### Users Table
 
 column name | data type | details
