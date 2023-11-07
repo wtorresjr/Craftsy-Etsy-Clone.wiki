@@ -616,9 +616,9 @@ user's information.`
     }
     ```
 
-## Get all Reviews by a Spot's id
+## Get all Reviews by a product's id
 
-`Returns all the reviews that belong to a spot specified by id.`
+`Returns all the reviews that belong to a product specified by id.`
 
 * Require Authentication: false
 * Request
@@ -654,6 +654,18 @@ user's information.`
           ],
         }
       ]
+    }
+    ```
+
+`Error response: Couldn't find a Spot with the specified id`
+  * Status Code: `404`
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "message": "Product couldn't be found"
     }
     ```
 
