@@ -807,3 +807,39 @@ user's information.`
       "message": "Review couldn't be found"
     }
     ```
+
+
+## Delete a Review
+
+`Delete an existing review.`
+
+* Require Authentication: true
+* Require proper authorization: Review must belong to the current user
+* Request
+  * Method: `DELETE`
+  * URL: `/api/reviews/<int:id>`
+  * Body: none
+
+`Successful Response`
+  * Status Code: `200`
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "message": "Successfully deleted"
+    }
+    ```
+
+`Error response: Couldn't find a Review with the specified id`
+  * Status Code: `404`
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "message": "Review couldn't be found"
+    }
+    ```
