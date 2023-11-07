@@ -626,7 +626,7 @@ user's information.`
   * URL: `/api/products/<int:id>/reviews`
   * Body: none
 
-* Successful Response
+`Successful Response`
   * Status Code: `200`
   * Headers:
     * Content-Type: application/json
