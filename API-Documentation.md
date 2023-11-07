@@ -844,3 +844,58 @@ user's information.`
     }
     ```
 
+# Favorites
+
+## View Favorites
+
+`Returns all favorites user picked`
+
+* Require Authentication: true
+* Request
+  * Method: `GET`
+  * URL: `/api/current-user/favorites`
+  * Body: none
+
+`Successful Response`
+  * Status Code: `200`
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "Favorites" :[
+        {
+          "id": 1,
+          "name": "Dot Painting",
+          "price": 2999.99,
+          "quantity": 1,
+          "preview_image_url": "/urlurlurl",
+        }
+      ]
+    }
+    ```
+
+`No Favorites Response`
+  * Status Code: `200`
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "Message" : "No Favorites added."
+    }
+    ```
+
+`Successful Response: Out of stock`
+  * Status Code: `200`
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "Message" : "Sorry, this item is sold out"
+    }
+    ```
