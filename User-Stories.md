@@ -176,6 +176,8 @@
 
 ***
 ## Shopping Cart
+- As a logged in user, items added to my cart will be retained after log out if no purchase was made.
+
 
 ### Feature: View Shopping Cart
 
@@ -205,6 +207,8 @@
 #### When I'm on the `/products/<int:id>` page:
 * As a site visitor or logged in user, I should see an "Add to cart" button on the right side of the page.
 * If I click on the "Add to cart" button, a modal appears with the text "1 item added to cart", an 80px x 60px preview image of the product just left of the text, as well as a "Keep Shopping" button and a "View cart & check out" button (which would redirect me to the checkout page when clicked) below the text.
+
+
 
 <br>
 
