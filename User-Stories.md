@@ -165,12 +165,12 @@
 
 ### Feature: Update A Review
 * As a logged in user, and if I had created a review for a product, an "Update Review" button should be displayed alongside my review on the selected product's details page.
-* If I click on the "Update Review" button, a modal will pop up with the review text and star rating fields pre-populated with the previous data.
+* If I click on the "Update Review" button, a modal will pop up with the review text (if one was added) and star rating fields pre-populated with the previous data.
 * If I click on the "Update" button, which is located at the bottom of the modal, the modal will close and the review will be updated in both the database and the product's details page.
 * If I click on the "Cancel" button, the modal will close and the review will remain unchanged in the database and on the product's details page.
 
 ##### Valid data:
-- Review text can be null; however if adding text, text must have a length between 3 and 255 characters.
+- Review text can be null; however, if the user decided to add text, text must have a length between 3 and 255 characters.
 - Star rating must be an integer between 1 and 5.
 
 
@@ -186,11 +186,13 @@
 
 #### As a site visitor or logged in user, one of the following would occur when I hover over the shopping cart icon:
 
-* If I do not have any products in my shopping cart, a non-clickable text “Cart” will appear below the shopping cart icon and disappear when I am no longer hovering over the icon.
-* If I have products in my shopping cart, a drop-down will appear displaying the number of cart items, the products (product’s price and product’s name), and an "x" button on the top-right corner of each product tile that would allow me to remove the selected product from the cart. I should also be able to see the subtotal of the cart items, as well as a "View cart & check out" button.
+* If I do not have any products in my shopping cart, a non-clickable text “Cart” will appear below the shopping cart icon and disappear when I am no longer hovering over the icon. The shopping cart icon will also not present any floating icon number.
+* If I have products in my shopping cart, a drop-down will appear displaying the number of cart items, the products (product’s price and product’s name), and an "x" button on the top-right corner of each product tile that would allow me to remove the selected product from the cart. I should also be able to see the subtotal of the cart items, as well as a "View cart & check out" button. The shopping cart icon will also display a floating icon number representing the number of items in the cart.
   * When I click on the "View cart & check out" button, I will be redirected to the `/cart` route, which will have all of the cart items' details displayed on the left-side of the page. These details include the product's name, the product's price, a drop-down for selecting the quantity of the product, a "Remove" button, and a "Save for later" button. On the right-side of the page, I should be able to select my mode of payment, see my shopping cart's total, the subtotal, the estimated shipping fee, and a button with the text "Proceed to Checkout".
   * As a site user, clicking on the "Proceed to Checkout" button will cause a modal to appear, prompting me to either "Continue as a guest", sign in, or register an account.
   * As a logged in user, clicking on the "Proceed to Checkout" button will redirect me to the checkout page.
+
+
 
 <br>
 
