@@ -979,6 +979,173 @@ user's information.`
     "message": "Successfully deleted."
   }
   ```
-#Shopping Cart
 
-##View Shopping Cart
+# Shopping Cart
+
+## View Shopping Cart
+
+`Returns all items in user's cart`
+
+- Require Authentication: False
+- Request
+  - Method: `GET`
+  - URL: `/api/cart/<int:order_id>`
+  - Body: none
+
+`Successful Response`
+
+- Status Code: `200`
+- Headers:
+  - Content-Type: application/json
+- Body:
+
+  ```json
+  {
+    "Cart": [
+      {
+        "id": 1,
+        "name": "Dot Painting",
+        "price": 2999.99,
+        "quantity": 1,
+        "preview_image_url": "http://product-preview-img.jpg"
+      },
+      {
+        "id": 2,
+        "name": "Dot Painting",
+        "price": 2999.99,
+        "quantity": 1,
+        "preview_image_url": "http://product-preview-img.jpg"
+      }
+    ]
+  }
+  ```
+
+`Successful Response: No items in cart`
+
+- Status Code: `200`
+- Headers:
+  - Content-Type: application/json
+- Body:
+
+  ```json
+  {
+    "Message": "You have no items in your cart."
+  }
+  ```
+
+## Add To Shopping Cart
+
+`Adds item(s) to user's cart`
+
+- Require Authentication: False
+- Request
+  - Method: `POST`
+  - URL: `/api/cart/<int:order_id>`
+  - Body:
+  ```json
+  {
+    "product_id": 1,
+    "order_id": 123456,
+    "quantity": 1,
+    "is_purchased": false
+  }
+  ```
+
+`Successful Response`
+
+- Status Code: `201`
+- Headers:
+  - Content-Type: application/json
+- Body:
+
+  ```json
+  {
+    "message": "Item added to cart."
+  }
+  ```
+
+## Remove From Shopping Cart
+
+`Removes an item from user's cart`
+
+- Require Authentication: False
+- Request
+  - Method: `DELETE`
+  - URL: `/api/cart/<int:order_id>/<int:product_id>`
+  - Body: None
+
+`Successful Response`
+
+- Status Code: `200`
+- Headers:
+  - Content-Type: application/json
+- Body:
+
+  ```json
+  {
+    "message": "Item removed from cart."
+  }
+  ```
+
+## Edit Shopping Cart
+
+`Edits quantity of item in user's cart`
+
+- Require Authentication: False
+- Request
+  - Method: `PUT`
+  - URL: `/api/cart/<int:order_id>/<int:product_id>`
+  - Body:
+  ```json
+  {
+    "quantity": 2
+  }
+  ```
+
+`Successful Response`
+
+- Status Code: `200`
+- Headers:
+  - Content-Type: application/json
+- Body:
+
+  ```json
+  {
+    "message": "Item successfully updated."
+  }
+  ```
+
+## Purchase Items In Cart
+
+`Completes a purchase of user's cart`
+
+- Require Authentication: True
+- Request
+  - Method: `PUT`
+  - URL: `/api/cart/<int:order_id>`
+  - Body:
+  ```json
+    "Cart":[
+      {
+        "product_id": 1,
+        "purchased": True
+      },
+      {
+        "product_id": 2,
+        "purchased": True
+      }
+    ]
+  ```
+
+`Successful Response`
+
+- Status Code: `200`
+- Headers:
+  - Content-Type: application/json
+- Body:
+
+  ```json
+  {
+    "message": "Purchase Completed."
+  }
+  ```
