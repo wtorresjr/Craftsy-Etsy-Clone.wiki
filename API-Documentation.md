@@ -97,7 +97,7 @@
 `Logs in a current user with valid credentials and returns the current user's
 information.`
 
-- Require Authentication: false
+- Require Authentication: False
 - Request
 
   - Method: `POST`
@@ -167,7 +167,7 @@ information.`
 `Creates a new user, logs them in as the current user, and returns the current
 user's information.`
 
-- Require Authentication: false
+- Require Authentication: False
 - Request
 
   - Method: `POST`
@@ -468,7 +468,7 @@ user's information.`
 
 `Updates and returns an existing Product.`
 
-- Require Authentication: true
+- Require Authentication: True
 - Require proper authorization: Product must belong to the current user
 - Request
 
@@ -541,7 +541,7 @@ user's information.`
 
 `Deletes an existing Product.`
 
-- Require Authentication: true
+- Require Authentication: True
 
 - Require proper authorization: Product must belong to the current user
 - Request
@@ -581,7 +581,7 @@ user's information.`
 
 `Returns all the reviews written by the current user.`
 
-- Require Authentication: true
+- Require Authentication: True
 - Request
   - Method: `GET`
   - URL: `/api/current-user/reviews`
@@ -631,7 +631,7 @@ user's information.`
 
 `Returns all the reviews that belong to a product specified by id.`
 
-- Require Authentication: false
+- Require Authentication: False
 - Request
   - Method: `GET`
   - URL: `/api/products/<int:id>/reviews`
@@ -686,7 +686,7 @@ user's information.`
 
 `Create and return a new review for a product specified by id.`
 
-- Require Authentication: true
+- Require Authentication: True
 - Request
 
   - Method: `POST`
@@ -766,11 +766,11 @@ user's information.`
 
 `Update and return an existing review.`
 
-- Require Authentication: true
+- Require Authentication: True
 - Require proper authorization: Review must belong to the current user
 - Request
 
-  - Method: PUT
+  - Method: `PUT`
   - URL: `/api/reviews/<int:id>`
   - Headers:
     - Content-Type: application/json
@@ -834,7 +834,7 @@ user's information.`
 
 `Delete an existing review.`
 
-- Require Authentication: true
+- Require Authentication: True
 - Require proper authorization: Review must belong to the current user
 - Request
   - Method: `DELETE`
