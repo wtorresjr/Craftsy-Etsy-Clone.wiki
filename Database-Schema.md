@@ -65,7 +65,7 @@ column name | data type | details
 id | integer | not null, primary key
 product_id | integer | not null, foreign key( products.id )
 user_id | integer | not null, foreign key ( users.id )
-order_id | integer 
+order_id | integer | not null
 quantity | integer | not null
 is_purchased | boolean | not null
 created_at | datetime | not null
