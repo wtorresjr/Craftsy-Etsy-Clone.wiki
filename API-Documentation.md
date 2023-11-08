@@ -953,6 +953,29 @@ user's information.`
   {
     "id": 1,
     "product_id": 1,
-    "user_id": 1  
+    "user_id": 1
+  }
+  ```
+
+## Delete a Favorite
+
+`Adds a product to favorites for the logged in user.`
+
+- Require Authentication: True
+- Request
+  - Method: `DELETE`
+  - URL: `/api/current-user/favorites/<int:id>`
+  - Body: None
+
+`Successful Response`
+
+- Status Code: `200`
+- Headers:
+  - Content-Type: application/json
+- Body:
+
+  ```json
+  {
+    "message": "Successfully deleted."
   }
   ```
