@@ -11,7 +11,8 @@
     * I would like the website to log me in upon successful completion of the sign-up form so that I can seamlessly access the site's functionality
 
   #### When I enter invalid data on the sign-up form:
-    * I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries (except my password) so that I can try again without needing to refill form fields I entered valid data into.
+    * I would like the website to inform me of the validation errors depending on what I failed to pass, and will reset the fields that I had validation errors on so that I can try again to pass again with valid information.
+   
 
 <br>
 
@@ -27,8 +28,7 @@
 
   #### When I enter invalid data on the log-in form:
 
-    * I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries (except my password).
-    * So that I can try again without needing to refill form fields I entered valid data into.
+    * I would like the website to inform me of the validations I failed to pass and clear all fields allowing me to submit valid data to log in to my account.
 
 <br>
 
@@ -60,7 +60,7 @@
 
   #### The following should be displayed/occur when I am on the `/products` route:
 
-    * If I hover over a product tile, a heart icon appears on the top-right corner of the product's thumbnail image which would allow me to favorite the product when clicked.
+    * If I hover over a product tile, a heart icon appears on the top-right corner of the product's thumbnail image which would allow me to favorite the product when clicked. If the user is hovering over the heart icon, the icon will slightly grow and a drop-shadow will occur on the heart icon.
     * If I click on a product tile, I will be redirected to the `/products/<int:id>` route to view that product's details.
     * If I click on the "Quick Shop" button, which is located at the bottom of each product tile, a modal will pop up with a preview of that product's details which include the product's price, average star rating, average number of reviews, and the product seller's shop name. I should also see a "View details" button and an "Add to cart" button at the bottom of the modal.
     * When the product seller's shop name is clicked, I am redirected to the seller's shop page.
@@ -231,13 +231,13 @@
 
 ### Feature: Add to Favorites
 
-* As a site visitor or logged in user, when I hover over a product's tile on the products page (`/products` route), a heart icon will appear on the upper-right corner of the product image.
+* As a site visitor or logged in user, when I hover over a product's tile on the products page (`/products` route), a heart icon will appear on the upper-right corner of the product image. If I click on the heart icon, the heart will be filled-in with a red color.
   * As a logged in user, clicking on the heart icon will cause a pop-up to display at the bottom of the page with the text "Saved to Favorites" while also adding the product to my favorites page and to the database.
   * As a site visitor, clicking on the heart icon will cause a modal to appear prompting me to log in or sign up for an account.
 
 * As a site visitor or logged in user, I should see a heart icon on the upper-right corner of a product's preview image on its details page.
-  * As a logged in user, clicking on the heart icon will cause a pop-up to display at the bottom of the page with the text "Saved to Favorites" while also adding the product to my favorites page and to the database.
-  * As a site visitor, clicking on the heart icon will cause a modal to appear prompting me to log in or sign up for an account.
+  * As a logged in user, hovering over the heart icon will cause a grey background color on the heart icon, and clicking on it will cause a pop-up to display at the bottom of the page with the text "Saved to Favorites" while also adding the product to my favorites page and to the database.
+  * As a site visitor, hovering over the heart icon will cause a grey background color on the heart icon and clicking on the heart icon will cause a modal to appear prompting me to log in or sign up for an account.
 
 <br>
 
