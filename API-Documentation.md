@@ -979,3 +979,6 @@ user's information.`
     "message": "Successfully deleted."
   }
   ```
+#Shopping Cart
+
+##View Shopping Cart
