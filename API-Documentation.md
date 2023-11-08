@@ -1128,11 +1128,11 @@ user's information.`
     "Cart":[
       {
         "product_id": 1,
-        "purchased": True
+        "purchased": true
       },
       {
         "product_id": 2,
-        "purchased": True
+        "purchased": true
       }
     ]
   ```
