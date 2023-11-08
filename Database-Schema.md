@@ -1,5 +1,6 @@
 
-<img width="1205" alt="Craftsy_DB_Schema" src="https://github.com/wtorresjr/Craftsy-Etsy-Clone/assets/122242426/c4436723-7a89-4e63-b6f9-46c9c92745b1">
+<img width="1205" alt="Craftsy_DB_Schema" src="https://github.com/wtorresjr/Craftsy-Etsy-Clone/assets/122242426/e403e859-4e07-47ca-928c-7dc90dc6e9d0">
+
 
 ### Users Table
 
@@ -65,6 +66,7 @@ id | integer | not null, primary key
 product_id | integer | not null, foreign key( products.id )
 user_id | integer | not null, foreign key ( users.id )
 order_id | integer 
+quantity | integer | not null
 is_purchased | boolean | not null
 created_at | datetime | not null
 updated_at | datetime | not null
