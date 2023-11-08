@@ -1,5 +1,6 @@
 
-<img width="1220" alt="Craftsy_DB_Schema" src="https://github.com/wtorresjr/Craftsy-Etsy-Clone/assets/122242426/975e2a36-554f-4de4-b78a-421bcc4e906e">
+<img width="1205" alt="Craftsy_DB_Schema" src="https://github.com/wtorresjr/Craftsy-Etsy-Clone/assets/122242426/c4436723-7a89-4e63-b6f9-46c9c92745b1">
+
 ### Users Table
 
 column name | data type | details
@@ -56,13 +57,14 @@ updated_at | datetime | not null
 * `product_id` references `products` table
 * `user_id` references `users` table
 
-### Orders Table
+### Cart Table
 
 column name | data type | details
 -- | -- | --
 id | integer | not null, primary key
 product_id | integer | not null, foreign key( products.id )
 user_id | integer | not null, foreign key ( users.id )
+order_id | integer 
 is_purchased | boolean | not null
 created_at | datetime | not null
 updated_at | datetime | not null
