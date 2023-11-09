@@ -1149,3 +1149,191 @@ user's information.`
     "message": "Purchase Completed."
   }
   ```
+
+# Product Images
+
+## Add A Product Image
+
+`Adds a product image by product id`
+
+- Require Authentication: True
+- Request
+  - Method: `POST`
+  - URL: `/api/products/<int:id>/images`
+  - Body:
+  ```json
+  {
+    "image_url": "http://productimage.jpg",
+    "preview": true
+  }
+  ```
+
+`Successful Response`
+
+- Status Code: `201`
+- Headers:
+  - Content-Type: application/json
+- Body:
+
+  ```json
+  {
+    "id": 1,
+    "image_url": "http://productimage.jpg",
+    "preview": true
+  }
+  ```
+
+  `Error Response: Wrong Product id`
+
+  - Status Code: `404`
+- Headers:
+  - Content-Type: application/json
+- Body:
+
+  ```json
+  {
+    "message": "Product id could not be found."
+  }
+  ```
+
+   `Error Response: Invalid file format`
+
+  - Status Code: `400`
+- Headers:
+  - Content-Type: application/json
+- Body:
+
+  ```json
+  {
+    "message": "Images must be .jpg, .jpeg, or .png format."
+  }
+  ```
+
+## Delete A Product Image
+
+`Deletes a product image by product id`
+
+- Require Authentication: True
+- Request
+  - Method: `DELETE`
+  - URL: `/api/products/<int:id>/images/<int:id>`
+  - Body: None
+
+`Successful Response`
+
+- Status Code: `200`
+- Headers:
+  - Content-Type: application/json
+- Body:
+
+  ```json
+  {
+    "message": "Product image deleted successfully."
+  }
+  ```
+
+`Error Response: Image not found`
+
+- Status Code: `404`
+- Headers:
+  - Content-Type: application/json
+- Body:
+
+  ```json
+  {
+    "message": "No image by that id."
+  }
+  ```
+
+# Review Images
+
+## Add A Review Image
+
+`Adds a review image by review id`
+
+- Require Authentication: True
+- Request
+  - Method: `POST`
+  - URL: `/api/reviews/<int:id>/images`
+  - Body:
+  ```json
+  {
+    "image_url": "http://reviewimage.png"
+  }
+  ```
+
+`Successful Response`
+
+- Status Code: `201`
+- Headers:
+  - Content-Type: application/json
+- Body:
+
+  ```json
+  {
+    "id": 1,
+    "image_url": "http://reviewimage.png",
+  }
+  ```
+
+  `Error Response: Wrong review id`
+
+  - Status Code: `404`
+- Headers:
+  - Content-Type: application/json
+- Body:
+
+  ```json
+  {
+    "message": "Review could not be found."
+  }
+  ```
+
+   `Error Response: Invalid file format`
+
+  - Status Code: `400`
+- Headers:
+  - Content-Type: application/json
+- Body:
+
+  ```json
+  {
+    "message": "Images must be .jpg, .jpeg, or .png format."
+  }
+  ```
+
+## Delete A Review Image
+
+`Deletes a review image by review id`
+
+- Require Authentication: True
+- Request
+  - Method: `DELETE`
+  - URL: `/api/reviews/<int:id>/images/<int:id>`
+  - Body: None
+
+`Successful Response`
+
+- Status Code: `200`
+- Headers:
+  - Content-Type: application/json
+- Body:
+
+  ```json
+  {
+    "message": "Review image deleted successfully."
+  }
+  ```
+
+`Error Response: Image not found`
+
+- Status Code: `404`
+- Headers:
+  - Content-Type: application/json
+- Body:
+
+  ```json
+  {
+    "message": "No review image by that id."
+  }
+  ```
