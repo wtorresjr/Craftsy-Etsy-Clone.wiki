@@ -290,10 +290,12 @@ user's information.`
         {
           "id": 1,
           "image_url": "http://product1-image-2.jpg",
+          "preview": false
         },
         {
           "id": 2,
           "image_url": "http://product1-image-3.jpg",
+          "preview": false
         },
       ]
     ]
@@ -366,10 +368,12 @@ user's information.`
         {
           "id": 1,
           "image_url": "http://product1-image-2.jpg",
+          "preview": false
         },
         {
           "id": 2,
           "image_url": "http://product1-image-3.jpg",
+          "preview": false
         },
       ],
       "Seller":{
@@ -436,11 +440,13 @@ user's information.`
     "Product_Images": [
       {
         "id": 3,
-        "image_url": "http://product1-image-4.jpg"
+        "image_url": "http://product1-image-4.jpg",
+        "preview": false
       },
       {
         "id": 4,
-        "image_url": "http://product1-image-5.jpg"
+        "image_url": "http://product1-image-5.jpg",
+        "preview": false
       }
     ]
   }
