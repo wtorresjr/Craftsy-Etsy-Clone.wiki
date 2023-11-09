@@ -11,7 +11,7 @@
     * I would like the website to log me in upon successful completion of the sign-up form so that I can seamlessly access the site's functionality
 
   #### When I enter invalid data on the sign-up form:
-    * I would like the website to inform me of the validation errors depending on what I failed to pass, and will reset the fields that I had validation errors on so that I can try again to pass again with valid information.
+    * I would like the website to inform me of the validations that I failed to pass, while also resetting the fields that I had validation errors on so that I can try filling out the form fields again to pass with valid information.
    
 
 <br>
