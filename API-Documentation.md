@@ -1024,7 +1024,7 @@ user's information.`
 - Require Authentication: False
 - Request
   - Method: `GET`
-  - URL: `/api/cart/<int:id>`
+  - URL: `/api/cart/<int:order_id>`
   - Body: none
 
 `Successful Response`
