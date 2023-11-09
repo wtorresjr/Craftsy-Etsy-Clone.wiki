@@ -359,7 +359,9 @@ user's information.`
       "description": "A cool lava lamp in blue with yellow wax."
       "price": 19.99,
       "preview_image_url": "http://product1-preview-image-url.jpg",
-      "user_id": 5
+      "user_id": 5,
+      "num_reviews": 2,
+      "avg_star_rating": 4,
       "Product_Images":[
         {
           "id": 1,
