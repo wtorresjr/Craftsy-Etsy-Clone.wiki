@@ -34,7 +34,7 @@
 
 ### Feature: Demo User
 
-* As an unregistered and unauthorized user, I would like an easy to find and clear button on both the `/signup` and `/login` pages to allow me to visit the site as a guest without signing up or logging in.
+* As an unregistered and unauthorized user, I would like an easy to find and clear button on both the `/signup` and `/login` pages to allow me to visit the site as a demo user without signing up or logging in.
 
   #### When I'm on either the `/signup` or `/login` pages:
 
