@@ -1024,7 +1024,7 @@ user's information.`
 - Require Authentication: False
 - Request
   - Method: `GET`
-  - URL: `/api/cart/<int:order_id>`
+  - URL: `/api/cart/<int:id>`
   - Body: none
 
 `Successful Response`
@@ -1075,14 +1075,13 @@ user's information.`
 - Require Authentication: False
 - Request
   - Method: `POST`
-  - URL: `/api/cart/<int:order_id>`
+  - URL: `/api/cart/<int:id>`
   - Body:
   ```json
   {
     "product_id": 1,
-    "order_id": 123456,
+    "cart_id": 123456,
     "quantity": 1,
-    "is_purchased": false
   }
   ```
 
@@ -1106,7 +1105,7 @@ user's information.`
 - Require Authentication: False
 - Request
   - Method: `DELETE`
-  - URL: `/api/cart/<int:order_id>/<int:product_id>`
+  - URL: `/api/cart/<int:id>/cart_items/<int:id>`
   - Body: None
 
 `Successful Response`
@@ -1119,6 +1118,18 @@ user's information.`
   ```json
   {
     "message": "Item removed from cart."
+  }
+  ```
+`Error Response (Cart item not found)`
+
+- Status Code: `404`
+- Headers:
+  - Content-Type: application/json
+- Body:
+
+  ```json
+  {
+    "message": "Item couldn't be found."
   }
   ```
 
@@ -1147,6 +1158,18 @@ user's information.`
   ```json
   {
     "message": "Item successfully updated."
+  }
+  ```
+`Error Response (Cart item not found)`
+
+- Status Code: `404`
+- Headers:
+  - Content-Type: application/json
+- Body:
+
+  ```json
+  {
+    "message": "Item couldn't be found."
   }
   ```
 
