@@ -356,7 +356,7 @@ user's information.`
 
 - Request
   - Method: `GET`
-  - URL: `/api/products/<int:id>`
+  - URL: `/api/products/<int:product_id>`
   - Body: none
 
 `Successful Response`
@@ -495,7 +495,7 @@ user's information.`
 - Request
 
   - Method: `PUT`
-  - URL: `/api/products/<int:id>`
+  - URL: `/api/products/<int:product_id>`
   - Headers:
     - Content-Type: application/json
   - Body:
@@ -568,7 +568,7 @@ user's information.`
 - Require proper authorization: Product must belong to the current user
 - Request
   - Method: `DELETE`
-  - URL: `/api/products/<int:id>`
+  - URL: `/api/products/<int:product_id>`
   - Body: none
 
 `Successful Response`
@@ -669,7 +669,7 @@ user's information.`
 - Require Authentication: False
 - Request
   - Method: `GET`
-  - URL: `/api/products/<int:id>/reviews`
+  - URL: `/api/products/<int:product_id>/reviews`
   - Body: none
 
 `Successful Response`
@@ -725,7 +725,7 @@ user's information.`
 - Request
 
   - Method: `POST`
-  - URL: `/api/products/<int:id>/reviews`
+  - URL: `/api/products/<int:product_id>/reviews`
   - Headers:
     - Content-Type: application/json
   - Body:
@@ -806,7 +806,7 @@ user's information.`
 - Request
 
   - Method: `PUT`
-  - URL: `/api/reviews/<int:id>`
+  - URL: `/api/reviews/<int:review_id>`
   - Headers:
     - Content-Type: application/json
   - Body:
@@ -873,7 +873,7 @@ user's information.`
 - Require proper authorization: Review must belong to the current user
 - Request
   - Method: `DELETE`
-  - URL: `/api/reviews/<int:id>`
+  - URL: `/api/reviews/<int:review_id>`
   - Body: none
 
 `Successful Response`
@@ -999,7 +999,7 @@ user's information.`
 - Require Authentication: True
 - Request
   - Method: `DELETE`
-  - URL: `/api/current-user/favorites/<int:id>`
+  - URL: `/api/current-user/favorites/<int:favorite_id>`
   - Body: None
 
 `Successful Response`
@@ -1024,7 +1024,7 @@ user's information.`
 - Require Authentication: False
 - Request
   - Method: `GET`
-  - URL: `/api/cart/<int:id>`
+  - URL: `/api/cart/<int:cart_id>`
   - Body: none
 
 `Successful Response`
@@ -1075,7 +1075,7 @@ user's information.`
 - Require Authentication: False
 - Request
   - Method: `POST`
-  - URL: `/api/cart/<int:id>`
+  - URL: `/api/cart/<int:cart_id>`
   - Body:
   ```json
   {
@@ -1105,7 +1105,7 @@ user's information.`
 - Require Authentication: False
 - Request
   - Method: `DELETE`
-  - URL: `/api/cart/<int:id>/cart_items/<int:id>`
+  - URL: `/api/cart/<int:cart_id>/cart_items/<int:cart_items_id>`
   - Body: None
 
 `Successful Response`
@@ -1217,7 +1217,7 @@ user's information.`
 - Require Authentication: True
 - Request
   - Method: `POST`
-  - URL: `/api/products/<int:id>/images`
+  - URL: `/api/products/<int:product_id>/images`
   - Body:
   ```json
   {
@@ -1274,7 +1274,7 @@ user's information.`
 - Require Authentication: True
 - Request
   - Method: `DELETE`
-  - URL: `/api/products/<int:id>/images/<int:id>`
+  - URL: `/api/products/<int:product_id>/images/<int:image_id>`
   - Body: None
 
 `Successful Response`
@@ -1312,7 +1312,7 @@ user's information.`
 - Require Authentication: True
 - Request
   - Method: `POST`
-  - URL: `/api/reviews/<int:id>/images`
+  - URL: `/api/reviews/<int:review_id>/images`
   - Body:
   ```json
   {
@@ -1367,7 +1367,7 @@ user's information.`
 - Require Authentication: True
 - Request
   - Method: `DELETE`
-  - URL: `/api/reviews/<int:id>/images/<int:id>`
+  - URL: `/api/reviews/<int:review_id>/images/<int:image_id>`
   - Body: None
 
 `Successful Response`
