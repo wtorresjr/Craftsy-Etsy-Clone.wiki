@@ -176,7 +176,7 @@
 
 ***
 ## Shopping Cart
-- As a logged in user, items added to my cart will be retained after log out if no purchase was made.
+- As a logged in user, items added to my shopping cart will be retained after log out if no purchase was made.
 
 
 ### Feature: View Shopping Cart
