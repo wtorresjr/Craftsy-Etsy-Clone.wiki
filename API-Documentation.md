@@ -1140,7 +1140,7 @@ user's information.`
 - Require Authentication: False
 - Request
   - Method: `PUT`
-  - URL: `/api/cart/<int:order_id>/<int:product_id>`
+  - URL: `/api/cart/<int:cart_id>/<int:product_id>`
   - Body:
   ```json
   {
