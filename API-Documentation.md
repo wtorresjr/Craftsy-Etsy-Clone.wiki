@@ -1330,6 +1330,7 @@ user's information.`
   ```json
   {
     "id": 1,
+    "review_id": 2,
     "image_url": "http://reviewimage.png",
   }
   ```
