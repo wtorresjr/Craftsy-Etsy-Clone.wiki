@@ -302,20 +302,6 @@ user's information.`
   }
   ```
 
-`Error Response: No products created`
-
-- Status Code: `200`
-- Headers:
-
-  - Content-Type: application/json
-
-- Body:
-  ```json
-  {
-    "message": "You have not created any items."
-  }
-  ```
-
 ## Get all Products created by the Current User
 
 `Returns all the products created by the currently logged in user.`
@@ -347,6 +333,21 @@ user's information.`
     ]
   }
   ```
+
+`Error Response: No products created`
+
+- Status Code: `404`
+- Headers:
+
+  - Content-Type: application/json
+
+- Body:
+  ```json
+  {
+    "message": "You have not created any items."
+  }
+  ```
+
 
 ## Get details of a Product by id
 
