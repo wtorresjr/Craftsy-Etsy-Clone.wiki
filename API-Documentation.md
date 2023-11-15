@@ -1030,6 +1030,19 @@ user's information.`
   }
   ```
 
+`Error response: Attempting to favorite a product that is currently favorited`
+
+- Status Code: `400`
+- Headers:
+  - Content-Type: application/json
+- Body:
+
+  ```json
+  {
+    "message": "This product has already been favorited. Please unfavorite product before attempting to favorite it again."
+  }
+  ```
+
 ## Delete a Favorite
 
 `Adds a product to favorites for the logged in user.`
