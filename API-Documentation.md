@@ -1085,7 +1085,7 @@ user's information.`
 
 `Returns all items in user's cart`
 
-- Require Authentication: False
+- Require Authentication: True
 - Request
   - Method: `GET`
   - URL: `/api/cart/<int:cart_id>`
@@ -1136,7 +1136,7 @@ user's information.`
 
 `Adds item(s) to user's cart`
 
-- Require Authentication: False
+- Require Authentication: True
 - Request
   - Method: `POST`
   - URL: `/api/cart/<int:cart_id>`
@@ -1166,7 +1166,7 @@ user's information.`
 
 `Removes an item from user's cart`
 
-- Require Authentication: False
+- Require Authentication: True
 - Request
   - Method: `DELETE`
   - URL: `/api/cart/<int:cart_id>/cart_items/<int:cart_items_id>`
@@ -1201,7 +1201,7 @@ user's information.`
 
 `Edits quantity of item in user's cart`
 
-- Require Authentication: False
+- Require Authentication: True
 - Request
   - Method: `PUT`
   - URL: `/api/cart/<int:cart_id>/cart_items/<int:cart_items_id>`
