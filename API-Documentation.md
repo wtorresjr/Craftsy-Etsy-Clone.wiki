@@ -1053,6 +1053,19 @@ user's information.`
   }
   ```
 
+`Error response: Removing a favorite that does not exist`
+
+- Status Code: '404'
+- Headers:
+  - Content-Type: application/json
+- Body:
+
+  ```json
+  {
+    "message": "No favorite by that id was found."
+  }
+  ```
+
 # Shopping Cart
 
 ## View Shopping Cart
