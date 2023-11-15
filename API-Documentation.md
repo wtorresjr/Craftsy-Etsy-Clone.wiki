@@ -297,6 +297,11 @@ user's information.`
           "image_url": "http://product1-image-3.jpg",
           "preview": false
         },
+        {
+          "id": 3,
+          "image_url": "http://product1-preview-image-url.jpg",
+          "preview": true
+        }
       ]
     }
     ]
@@ -391,6 +396,11 @@ user's information.`
           "image_url": "http://product1-image-3.jpg",
           "preview": false
         },
+        {
+          "id": 3,
+          "image_url": "http://product1-preview-image-url.jpg",
+          "preview": true
+        }
       ],
       "Seller":{
         "id": 5,
