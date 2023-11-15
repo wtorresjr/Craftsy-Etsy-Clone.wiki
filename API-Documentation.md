@@ -867,6 +867,19 @@ user's information.`
   }
   ```
 
+`Error Response: User not an owner of Review`
+
+  - Status Code: `403`
+- Headers:
+  - Content-Type: application/json
+- Body:
+
+  ```json
+  {
+    "message": "current user does not own this review"
+  }
+  ```
+
 ## Delete a Review
 
 `Delete an existing review.`
@@ -901,6 +914,19 @@ user's information.`
   ```json
   {
     "message": "Review couldn't be found"
+  }
+  ```
+
+`Error Response: User not an owner of Review`
+
+  - Status Code: `403`
+- Headers:
+  - Content-Type: application/json
+- Body:
+
+  ```json
+  {
+    "message": "current user does not own this review"
   }
   ```
 
@@ -1363,6 +1389,19 @@ user's information.`
   }
   ```
 
+`Error Response: User not an owner of Review`
+
+  - Status Code: `403`
+- Headers:
+  - Content-Type: application/json
+- Body:
+
+  ```json
+  {
+    "message": "current user does not own this review"
+  }
+  ```
+
 ## Delete A Review Image
 
 `Deletes a review image by review id`
@@ -1386,6 +1425,19 @@ user's information.`
   }
   ```
 
+`Error Response: Wrong review id`
+
+  - Status Code: `404`
+- Headers:
+  - Content-Type: application/json
+- Body:
+
+  ```json
+  {
+    "message": "Review could not be found."
+  }
+  ```
+
 `Error Response: Image not found`
 
 - Status Code: `404`
@@ -1396,5 +1448,18 @@ user's information.`
   ```json
   {
     "message": "No review image by that id."
+  }
+  ```
+
+`Error Response: User not an owner of Review`
+
+  - Status Code: `403`
+- Headers:
+  - Content-Type: application/json
+- Body:
+
+  ```json
+  {
+    "message": "current user does not own this review"
   }
   ```
