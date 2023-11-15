@@ -280,7 +280,7 @@ user's information.`
   ```json
   {
     "Products":[
-      "id": 1,
+    { "id": 1,
       "name": "Daniels Lamp",
       "description": "A cool lava lamp in blue with yellow wax."
       "price": 19.99,
@@ -298,6 +298,7 @@ user's information.`
           "preview": false
         },
       ]
+    }
     ]
   }
   ```
