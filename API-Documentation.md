@@ -340,9 +340,9 @@ user's information.`
   }
   ```
 
-`Error Response: No products created`
+`Successful Response: No products created`
 
-- Status Code: `404`
+- Status Code: `200`
 - Headers:
 
   - Content-Type: application/json
@@ -441,6 +441,7 @@ user's information.`
       "name": "Dot Painting",
       "description": "Hand painted black dot on 24 x 36 white canvas.",
       "price": 2999.99,
+      "quantity": 1
       "preview_image_url": "http://product2-preview-image-url.jpg"
     }
     ```
@@ -567,7 +568,7 @@ user's information.`
 
   ```json
   {
-    "message": "Product couldn't be found"
+    "message": "Product not found"
   }
   ```
 
@@ -725,7 +726,7 @@ user's information.`
 
   ```json
   {
-    "message": "Product couldn't be found"
+    "message": "Product not found"
   }
   ```
 
