@@ -983,7 +983,7 @@ user's information.`
 
   ```json
   {
-    "Message": "You have no saved favorites."
+    "message": "You have no saved favorites."
   }
   ```
 
@@ -996,7 +996,7 @@ user's information.`
 
   ```json
   {
-    "Message": "Sorry, this item is sold out"
+    "message": "Sorry, this item is sold out"
   }
   ```
 
@@ -1129,7 +1129,7 @@ user's information.`
 
   ```json
   {
-    "Message": "You have no items in your cart."
+    "message": "You have no items in your cart."
   }
   ```
 
