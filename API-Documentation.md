@@ -1324,6 +1324,32 @@ user's information.`
   }
   ```
 
+`Error Response: Cart not found.`
+
+- Status Code: `404`
+- Headers:
+  - Content-Type: application/json
+- Body:
+
+  ```json
+  {
+    "message": "Cart not found."
+  }
+  ```
+
+`Error Response: Cart Item not found.`
+
+- Status Code: `404`
+- Headers:
+  - Content-Type: application/json
+- Body:
+
+  ```json
+  {
+    "message": Cart item 1 not found."
+  }
+  ```
+
 # Product Images
 
 ## Add A Product Image
