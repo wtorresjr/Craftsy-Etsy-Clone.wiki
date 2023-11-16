@@ -1133,6 +1133,19 @@ user's information.`
   }
   ```
 
+`Error Response: Cart not found.`
+
+- Status Code: `404`
+- Headers:
+  - Content-Type: application/json
+- Body:
+
+  ```json
+  {
+    "message": "Cart not found."
+  }
+  ```
+
 ## Add To Shopping Cart
 
 `Adds item(s) to user's cart`
@@ -1160,6 +1173,19 @@ user's information.`
   ```json
   {
     "message": "Item added to cart."
+  }
+  ```
+
+`Error Response: Cart not found.`
+
+- Status Code: `404`
+- Headers:
+  - Content-Type: application/json
+- Body:
+
+  ```json
+  {
+    "message": "Cart not found."
   }
   ```
 
@@ -1195,6 +1221,18 @@ user's information.`
   ```json
   {
     "message": "Item couldn't be found."
+  }
+  ```
+`Error Response: Cart not found.`
+
+- Status Code: `404`
+- Headers:
+  - Content-Type: application/json
+- Body:
+
+  ```json
+  {
+    "message": "Cart not found."
   }
   ```
 
@@ -1235,6 +1273,19 @@ user's information.`
   ```json
   {
     "message": "Item couldn't be found."
+  }
+  ```
+
+`Error Response: Cart not found.`
+
+- Status Code: `404`
+- Headers:
+  - Content-Type: application/json
+- Body:
+
+  ```json
+  {
+    "message": "Cart not found."
   }
   ```
 
