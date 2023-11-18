@@ -329,7 +329,7 @@ user's information.`
 - Body:
   ```json
   {
-    "Products":[
+    "User_Products":[
       "id": 1,
       "name": "Daniels Lamp",
       "description": "A cool lava lamp in blue with yellow wax."
