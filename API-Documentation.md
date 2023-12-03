@@ -1089,7 +1089,7 @@ user's information.`
 - Require Authentication: True
 - Request
   - Method: `GET`
-  - URL: `/api/cart/<int:cart_id>`
+  - URL: `/api/cart`
   - Body: none
 
 `Successful Response`
@@ -1104,6 +1104,7 @@ user's information.`
     "Cart": [
       {
         "id": 1,
+        "product_id": 1,
         "name": "Dot Painting",
         "price": 2999.99,
         "quantity": 1,
@@ -1111,6 +1112,7 @@ user's information.`
       },
       {
         "id": 2,
+        "product_id": 1,
         "name": "Dot Painting",
         "price": 2999.99,
         "quantity": 1,
@@ -1153,12 +1155,11 @@ user's information.`
 - Require Authentication: True
 - Request
   - Method: `POST`
-  - URL: `/api/cart/<int:cart_id>`
+  - URL: `/api/cart`
   - Body:
   ```json
   {
     "product_id": 1,
-    "cart_id": 123456,
     "quantity": 1,
   }
   ```
@@ -1196,7 +1197,7 @@ user's information.`
 - Require Authentication: True
 - Request
   - Method: `DELETE`
-  - URL: `/api/cart/<int:cart_id>/cart_items/<int:cart_items_id>`
+  - URL: `/api/cart/cart_items/<int:cart_items_id>`
   - Body: None
 
 `Successful Response`
@@ -1243,7 +1244,7 @@ user's information.`
 - Require Authentication: True
 - Request
   - Method: `PUT`
-  - URL: `/api/cart/<int:cart_id>/cart_items/<int:cart_items_id>`
+  - URL: `/api/cart/cart_items/<int:cart_items_id>`
   - Body:
   ```json
   {
@@ -1296,16 +1297,16 @@ user's information.`
 - Require Authentication: True
 - Request
   - Method: `PUT`
-  - URL: `/api/cart/<int:cart_id>`
+  - URL: `/api/cart`
   - Body:
   ```json
     "Cart":[
       {
-        "product_id": 1,
+        "item_id": 1,
         "purchased": true
       },
       {
-        "product_id": 2,
+        "item_id": 2,
         "purchased": true
       }
     ]
