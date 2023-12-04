@@ -3,7 +3,7 @@
 * Users can sign up, log in, and log out.
 * Users can use a demo log in to try the site.
 * Users can't use certain features without logging in (like Creating Products, leaving reviews, etc.)
-* Users who log in while browsing a product will be redirected to the product page.
+* Users who log in while browsing a product will be redirected to the home page.
 * Logged out users are redirected to home page.
 
 
