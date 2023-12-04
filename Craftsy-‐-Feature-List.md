@@ -12,7 +12,7 @@
 _All Users:_
 * Should be able to view all Products.
 
-_Authenticated / Authorized Users:_
+_Authenticated & Authorized Users:_
 * Should be able to create a Product.
 * Should be able to update their Product(s).
 * Should be able to delete their Product(s).
