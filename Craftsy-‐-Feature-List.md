@@ -41,7 +41,7 @@ _Authenticated Users:_
 
 ## **Favorites**
 
-_Authenticated / Authorized Users:_
+_Authenticated & Authorized Users:_
 * Should be able to view all of their favorite products.
 * Should be able to favorite products.
 * Should be able to delete products from their favorites.
