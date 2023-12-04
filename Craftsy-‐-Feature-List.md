@@ -23,7 +23,7 @@ _Authenticated & Authorized Users:_
 _All Users:_
 * Should be able to view all reviews on a Product.
 
-_Authenticated / Authorized Users:_
+_Authenticated & Authorized Users:_
 * Should be able to create a review for a Product.
 * Should be able to update their review for a Product.
 * Should be able to delete their review from a Product.
