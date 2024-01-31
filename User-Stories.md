@@ -8,7 +8,7 @@
     #### When I'm on the `/signup` page:
 
     * I would like to be able to enter my first name, last name, email, username, and preferred password on a clearly laid out form.
-    * I would like the website to log me in upon successful completion of the sign-up form so that I can seamlessly access the site's functionality
+    * I would like the website to log me in upon successful completion of the sign-up form so that I can seamlessly access the site's functionality.
 
   #### When I enter invalid data on the sign-up form:
     * I would like the website to inform me of the validations that I failed to pass so that I can attempt to fill out the fields again with valid information. Example: Password is too short or username already taken.
@@ -23,7 +23,7 @@
   #### When I'm on the `/login` page:
 
     * I would like to be able to enter my email or username and password on a clearly laid out form.
-    * I would like the website to log me in upon successful completion of the log-in form so that I can seamlessly access the site's functionality
+    * I would like the website to log me in upon successful completion of the log-in form so that I can seamlessly access the site's functionality.
 
   #### When I enter invalid data on the log-in form:
 
