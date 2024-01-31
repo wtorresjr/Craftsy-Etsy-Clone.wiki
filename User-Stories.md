@@ -33,9 +33,9 @@
 
 ### Feature: Demo User
 
-* As an unregistered and unauthorized user, I would like an easy to find and clear button on both the `/signup` and `/login` pages to allow me to visit the site as a demo user without signing up or logging in.
+* As an unregistered and unauthorized user, I would like an easy to find and clear button on both the signup and login modals to allow me to visit the site as a demo user without signing up or logging in.
 
-  #### When I'm on either the `/signup` or `/login` pages:
+  #### When I'm on either the signup or login modals:
 
   * I can click on a Demo User button to log me in and allow me access as a normal user so that I can test the site's features and functionality without needing to stop and enter credentials.
 
@@ -47,7 +47,7 @@
 
   #### While on any page of the site:
 
-  * I can log out of my account and be redirected to the `/home` route so that I can easily log out to keep my information secure.
+  * I can log out of my account and be redirected to the homepage `/` route so that I can easily log out to keep my information secure.
 
 
 ***
