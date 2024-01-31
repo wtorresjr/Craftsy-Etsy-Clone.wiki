@@ -23,8 +23,7 @@
   #### When I'm on the `/login` page:
 
     * I would like to be able to enter my email or username and password on a clearly laid out form.
-    * I would like the website to log me in upon successful completion of the log-in form.
-    * So that I can seamlessly access the site's functionality
+    * I would like the website to log me in upon successful completion of the log-in form so that I can seamlessly access the site's functionality
 
   #### When I enter invalid data on the log-in form:
 
