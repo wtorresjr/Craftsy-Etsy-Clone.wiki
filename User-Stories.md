@@ -11,7 +11,7 @@
     * I would like the website to log me in upon successful completion of the sign-up form so that I can seamlessly access the site's functionality
 
   #### When I enter invalid data on the sign-up form:
-    * I would like the website to inform me of the validations that I failed to pass so that I can try filling out the fields again with valid information. Example: Password is too short or username already taken.
+    * I would like the website to inform me of the validations that I failed to pass so that I can attempt to fill out the fields again with valid information. Example: Password is too short or username already taken.
    
 
 <br>
@@ -27,7 +27,7 @@
 
   #### When I enter invalid data on the log-in form:
 
-    * I would like the website to inform me of the validations I failed to pass and clear all fields allowing me to submit valid data to log in to my account.
+    * I would like the website to inform me of the validations I failed to pass so that I can attempt to fill out the form again with valid data to log in to my account.
 
 <br>
 
