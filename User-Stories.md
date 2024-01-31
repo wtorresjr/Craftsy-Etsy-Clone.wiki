@@ -5,7 +5,7 @@
 ### Feature: Sign Up
 * As an unregistered and unauthorized user, I want to be able to sign up for the website via a sign-up form.
 
-    #### When I'm on the `/signup` page:
+    #### When I'm on the signup modal (accessible through the homepage: `/`):
 
     * I would like to be able to enter my first name, last name, email, username, and preferred password on a clearly laid out form.
     * I would like the website to log me in upon successful completion of the sign-up form so that I can seamlessly access the site's functionality.
@@ -20,7 +20,7 @@
 
 * As a registered and unauthorized user, I want to be able to log in to the website via a log-in form.
 
-  #### When I'm on the `/login` page:
+  #### When I'm on the login modal (accessible through the homepage: `/`):
 
     * I would like to be able to enter my email or username and password on a clearly laid out form.
     * I would like the website to log me in upon successful completion of the log-in form so that I can seamlessly access the site's functionality.
